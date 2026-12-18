@@ -8,7 +8,7 @@
 
 Подробные методы, результаты, таблицы и ограничения собраны в [итоговом отчёте](results/final_report/comprehensive_research_report.md). Основные источники точных сравнений: [focused H1–H5 report](results/focused_followup/focused_hypothesis_report.md) и [main selected-test comparisons](results/seed_expansion/main_primary_selected_test_comparison.json).
 
-## Результаты в двух словах
+## Результаты 
 
 - **Focused H1–H5:** 864 конфигурации; H1/H3/H5 используют 18 парных seed, H2/H4 — 12 новых seed. После Holm-коррекции шесть из 35 H1-сравнений test loss показали более высокий loss у SGLD, а ни одно сравнение вероятности productive exit против SGD не было значимым.
 - **Расписание температуры:** equal-energy schedule показал меньший test loss в трёх из пяти benchmark families; для двух негладких 2D-задач значимого эффекта не обнаружено.
