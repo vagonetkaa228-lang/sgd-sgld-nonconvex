@@ -1,0 +1,1874 @@
+[
+  {
+    "base_config_hash": "3278fa25f32c4a895559ba8df26ee680f33b6a8f3074d16afc1619d6c005b64d",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\81530116-322f-4d12-b3f4-4815fe51d0ca",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6039ecfedecfd674492126d715c9d12e86c4b5e85635ae306f467489ebf7dde5",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\69329af6-8c15-4d55-ae1d-fddd26c2f749",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2c6e506e6d9362b26c488e4b6d232630eeab840d3b9a2ed00ac3f974bba31f92",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\00a54b8e-0d52-48cb-ad44-e78261544ba7",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "4fd7764efc38b5e9b1a4602e77928e497f36a06a0657ef131277cbdf7ebf1bab",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\852516a0-987c-4591-9597-c3610621a506",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e0dd0dd721b1e2f8e0d935ebd2893e33412749ee334592da832a111c1c091e18",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\47b8ae08-880a-4ce8-907f-b492c0b91327",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "b70cd5c73367247766eec0000d9e8fea130a8b7b9b1615d64b20bf63a7176de6",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c31568cd-4a1b-4703-8693-e3be61dd4fb8",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f2b86c57dcbeb46e984ae767edf967fc0b2fc33a054165e6fd6e5538d8a6fc60",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\06a3addb-fecd-4b8f-af08-d31e64447919",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "145821b893eb2acf398b9cde70a1ef30b851e2573a87b2928601fb537ef0bd17",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\23043a5e-a210-4e6f-adb3-d46bb7654254",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e49db00e33e5e4c775da581189bd0da65b54e2cca1347717b69b91eabccd13ad",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 11,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 11,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 11,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 11,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4271c147-46e8-4908-a48f-c8b4ba1bc8e8",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2687725ad9bb933c717025a8f9cb1a57850a55f9137a153ce0114a07acb44390",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 11,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 11,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 11,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 11,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\373d7d59-0cfd-42c7-9058-217b0f4b67ab",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "04f6f52033818c6cbbc6addc927bf6a65cff994e3edd455e6c07c52cae34c20a",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b82d0cfb-93fc-4500-8b64-41f75c0c713e",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "4685afc7582bd645dae4e4cf43faf642c8527e7cf5b011c97a3f8034bc72d66f",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\1a89711b-5517-42c0-8142-62ffb4750f26",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6881d545385efd685c33dd189cc96e23538c529be8062ec306007b008b244e81",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\e3acc803-7dcb-46bb-b264-ee71b9787a70",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "3c5584a02361afdc759af7b13e473fc5f41ae4e7153507be80e54e7ebe55bbbb",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\42fdd104-bdce-40f2-a690-f538327cceae",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "97bbc774a622ae7495eb8311e0915ffb7c9d325df575d9ec657d4226a5434862",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\23e7d1b8-0e60-4aa8-b1c6-6bfde72e243c",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "3ec6442ffb4c3643a9255683e0a0a15d5a87400e8a8bf3c01f6f2f83f9cf00e8",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4c23e23a-0028-443a-8007-bdc3bfdec530",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "d0775b67d0d76a46c982380ae5a9c36854466bb0988888f2f3e0902f84c6081b",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\e860b1ed-475a-41c2-baa8-2cec981c99da",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f88bd8c25b432a9323e6c3516681a6706b1d3a10ef23ad5ec4cba52b2c60968f",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4c14f7a2-6030-4e3a-b783-9f960f095143",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "976c71359dc1908c46b270dd2491d95e83a46310a2fdcfe932dd91006b490989",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\dc92e141-490e-4089-a0b4-0b0ce159c780",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "18d3e59d46cafcf077e980b91c5b5828f1cf20a1a4ca162415d115c42a1663cb",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\dc54bb3c-1b1a-4f12-84b1-9f8ead05ba5d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "cc5752711f1a4f52b4f7461e058ac9d36c6d3e03c3c63a6b65d02f79ebaaa8b8",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c5bde1eb-cc2a-4e1a-8711-c3e67790c44d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "753a4bb24a6cb09106660a18b1c4d4426d3b0ae9b096071718ccc1288e01092a",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\547f8947-8ac7-4483-80b3-75d9f6017d4e",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "35cc4aad939095e4444544c352069de20308ba6c10172ffcf4a9cdda9b9a3bb7",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a65f9dec-dbea-4865-868f-c7e5607ac57a",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "1c588477ba0f7cb4b0331e3847c9ab778bf1fe854222693597682334a06f621b",
+    "conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c75ec6cf-a797-431b-8b4a-5cd8694ef9ca",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "480b65df0db31be0b7646c60c7927fdcfd63f31347a2bf314f18e0e3223e4628",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2ca11e33-9149-43c7-b83a-5343af479bf6",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "992a69d7d9f048fdaf9e2d3963870b3ddf85f7a0566865204177bba082331e86",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\1acb1f3c-c3c9-4f3e-835c-800299b714c3",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "19693ca75ba14cafba1625b728ec9ebe965b71aa1e5fd1a5c58b106559949386",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\75d642bd-2a76-4480-bb0d-49da84329ae0",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2b311400f8b5e46d9c440c8d8b576c96faf9b9ebf610a7c29ec467b3ad6d0339",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\40945d07-2f35-47ef-b59c-6077b9a0fbdd",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "7010c92ef534ff9ea5fb8489b8dae8b0b9c286ea15f3014ec836c84164b10e6f",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\13b8c0b3-7493-4e78-be21-4f16e5d294e9",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "860a1b4bc72cbf7f418c1136130f6a3340c76da016bcc86ce707edbb280ccfaa",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\d41e07e7-3be8-473a-9a87-06c9fe178d9d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "3a0310f79090445f2b93f3d9407100c1a3065eb51e1b8519fa857c5426beb04a",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4caaff42-3b2c-4583-b8d4-3d1b1f1e3425",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "d869d705d178936977cfd691410fd0f8658cb4a37476edf0375060897385deda",
+    "conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a7345ecc-afd3-4f20-b8fc-37f64ac27c08",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "3b5d89a4828073c1b12904aa344053346b967eeba5b003426d55446182e40793",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a9210ea0-7d73-48ad-b87f-0015f3bdd2c2",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f461d5b61a83fed265d3d585513cef3f6251520f1318cb6b76eb7924c554aa9b",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a91c6625-3f84-4366-ac09-d95b4cc562f4",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "5e634eef8545ca0b64fd79c537a4756bd7d8a3ea62294ced2f7b42843afd0fd5",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2bf267ce-205f-49eb-a443-2a471d790250",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "5606cef43cfda7dc058e57e8a215c3aa28f8ada7f4fcfcac70bc4e9391814e1a",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2da34bf8-c4c9-4768-8078-397c008cffad",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "88ab76008c640e0095cb17a9814a351eaa8b57988cecda5aa22fdebb7c00251c",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\5d788a27-73d7-4913-ac88-e1b86adc54ca",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "7b868e64881c80d6938c97abf57bbc333fab007a70c46ac214c87f7a6ede8f60",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\1f356bba-f1b9-4ad6-bf7c-ff2bde53b99b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2f065cba0d9fb9527886ade31c28afb9ffb7d3e226118bcb43e9d592d6a20b88",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\574fabf8-dbfa-4034-9d79-bc7808e52ab6",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "d998458fe758f410826b160058bda996db6afd8452b70c3317b66aedbf6761c9",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b31294ca-567a-438b-9bad-fdcbc11f7d8d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "b1493f7329560a1f12c672687b452f10f584c819ff18a4971f4ac8882f6fd20e",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\179e63ab-737f-4f7b-b6cf-9cc5ef7fb74c",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "26d1f06b671326fddb7ce211f55f49c772c31a3ce3e3bd749713ee8f73267352",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2bacb6af-4362-4e99-9d10-4486800b8df5",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f69fb8ecf279726b3cb4c1a38b89de52be2bd8b34ef3a5576356906fdda661a5",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\9ee57533-f337-4291-a098-417f8630887b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "88ccb2b20eb54531045ba0b930387b028ed05b29517919513b26463483e17166",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\5c94c13e-06e5-4fee-8b6d-2034f6a10aeb",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "ba5cb195a2c936c9b8e7c469d1fd56e2b550f5a06323831feb4b5fc9d5cedbdb",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c3fd184c-46d7-4fc9-bd1a-72c8627143f2",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "0354c8bb62a1ca6c700d2df856e0b9bf58970b563d07a3e64862f0cd7b0fe6d4",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\8de0b744-55da-408c-8457-08270bbfc995",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "012ab4813683e92cd878f0a295ea83c17d433a6785cdfc84b4d8861385e9ec2c",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c61a3752-980f-4ba7-bf45-2d4324b18f3f",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "1804d600460fd4e762d855ac7aac425a434b66cd391b6b1bccb00dde36c1efd4",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\24cfcc39-c2e3-4777-9016-1e69a8474676",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2bdf6bb92ba8918bd356078ae92beeef69b69e72233f20a7957523bc9158679d",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b41e8bd2-0431-4ff7-98f0-6c0f82caa699",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a74df9dee6f54e7ca47c93578990cb4a83f75f4f24bf3d55d0c4e72a0d947f54",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\23466eea-c5f8-4a0e-8caa-06d7da433148",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "965b84b35a9d30de051d2c82a13bde3e0c1a19af7ce769450d93d94a658937f0",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\ff932841-a47e-4032-8050-dd1fa36291d3",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "d271d37ed381536eee23eee25c21e5c241b9eeff0934d6f978427f10fe1c283e",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\98f15e38-a17e-4f7b-8f50-fbff38590859",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "9731edcd96ff1ee5752a9267b158e2a5f100c546580b7317a788b56ab1c5c999",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a00535eb-be04-4dac-a6eb-5a5920f2c08d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2c0e4a554e7f17a7e1bd5ff7f08d636063c633f1ccda96feea86be1bfb867c9e",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\1811709b-af51-4ae5-be42-9a9a8c689f44",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "86f48f6d403ab59b84fb8c0ded0dac33e1934c9aacc44bc529e3580a556067d9",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4ea0a8eb-b089-488e-86f3-83edd3b308d6",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "86e464aefb0dc560fbede0deb41b7a135dd2e78349e05ff652602df22127c897",
+    "conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\eeeecef0-0e9a-412e-8516-cf88dc6026ee",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "8c3d4df0087081453c50f2a33110ac4031ae9e85ebf12057c03f15ad4b2b86af",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f25aa9b2-98d7-439c-80bf-b8d83f489e0e",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "29846930a6e0745b46c6e8e1bf39722cb761468f2e60d802874d3285a4b6f6ca",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f4ecc569-12b3-4359-ae63-86ee1a06dd7b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "782c09ac1ca81e9c27e134b4b029c97bf1213c9450a5a49d428d83bdf7afc2b7",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b2d0a975-8715-4dc5-9d03-1cc163b83ee5",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a121884a910aafe04c0121c6b2598032fa2951b47fb2f4f0d361178b219fca68",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\7f80f4ba-51a7-4c00-92dd-016eba37d9c2",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "799f008f7c932d2e8c1a3ad9ac921e4143d1f34edd1990c371bf95eae1bc1440",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\3bd5d09e-0272-4bb6-b847-635ffe684d71",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6c370652e6e53c05401e12afd7144017400e2af418e1e2de5738178eb49a6a83",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\87401a63-e009-4cea-93dc-b96eabcb8b70",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "46614acd1d0de1310212e36a49d105ad8c6865a24546cab4486a86e604af19f9",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b3056e71-b686-4ace-8671-adc0146b3bae",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f5744c3c870f639f0d09958ee08aed6afb95f770de127d0f66d6a9df62c55099",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2d461ae6-391b-465d-bf39-305e7f185c12",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a12b7f7b2b3bde7c761e5e65d13e95068894ca478c9928fc43b9a3b97cbdeb15",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\fda1d6f3-00ac-4dd8-81c5-572f9806e07f",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "2937ea32d09c312ce5cb1a3795c2de866d29b51889584016962e7e3373d8d629",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\623672e8-395d-4cee-9808-ad94ca8787ba",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "903f8fa963f476e60575a9ab2b7260b77c04162d3f7eb8e24f0ca67b6df06605",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\75d25298-1f78-44a5-9ba7-a8a4a4a5c0e5",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6aaa2644050503140637293a19fe51d5adaf94ebf80eebdbf626e1c7fcbfe30e",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2331b80c-b75e-419f-95d3-968da50bcb6c",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "61e6169fa7f6c0eb6563c51dd21312f8e62c08a2cc9b49c5ebc7059eadfb6184",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\8cd15f9a-4d08-4309-a774-29a121e979a9",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "f778d2e9d8503ccbb131721b298a26517ec51fa400e1b4f2952acb61d7a56f39",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\96828591-8b8e-4996-9016-b5907073d579",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "52d6fc991b13f2bc4d336e012ccb0b3645b284d8bdb5f8aebe1cf064b4e512ee",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\8d4b8b7b-4dd3-41f8-8175-0c9a76cca626",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6d58dc4f38c61d204834cc8bb66d8be2bb4574b600286856b8eb71a044c80903",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f41ce3b3-4f6f-4c5d-909c-1ce8b9418636",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "c774b372c16a7a2d6422344384dd8b147f39fc8977bd685a61bd5584288dffa1",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\17662827-9daa-4d22-82a6-11acead52c94",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "dede25d2ef9585fbebedefd6a842249f3ac59c73bab418b82954b8951f455067",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\a31c8ec1-64f7-4a13-84ff-d6a4fcfbfafd",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e6b4dfadf5547c81bb22f5747958df704184f63b9780b32bf337b1b78fc8524e",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f54e33e9-ab0e-49b8-8378-0f20ebdcc1cc",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "76043eca4d144d761b0afa9aa8b37c059498de7987ee21f34a156f21f3bf0d39",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\112aa3fe-de22-41f3-9235-f09e3c8fd755",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "de1b17943d3c5da85f847b4a7231cf5ef82d6c815d12f0c46810ce7302b9fef5",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\39a3a29c-5534-4966-87fb-e79726bf2769",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "426411762b9efadd61257823f2eca6646488dbc9d715a0a27eae3ca8d66cce65",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\31062c1a-4b2c-4104-a5f4-fb066a9bf5ee",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "39b7bd96e79689e90e0852782b10bdc8c5cc753c2538f3286c832c8b03478724",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\27a526a2-b38a-458b-81b7-a451286f51a1",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "c348c12096b297e784848f9b64df0543fdb66bdd013737af85f5b50fc416a48b",
+    "conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f562ac5a-d121-474e-b60d-f60c8d55f9c4",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a5398ddedae8e1647b2863494391f9960607441111d0ff7675f7aba4d3fdf812",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\31432ca6-da57-4d29-85f4-5e164a82fca7",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "da02a1edc1a492a2e3ad1f2814c5fac3fb2d454582301f93ab764a6bd8ac0129",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\9814963c-fffd-41a1-8945-730e85a235cf",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "c23b8b619afcdb2d807f75912bc16d2d904240373223c26e51bd4f4ddd56b6d6",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\d0e8c6c7-0111-4424-801b-827b05bf4002",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "9935cb865e6b0843e423dc921b9699f92ed6c4fa831f62d2c4cb8927c50cdf49",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\4f55f72d-eb1d-4327-bb01-959700adcc65",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "0bdaf7bca0b006edcaebf36cef0a02fc431bff160bb08f054407fb9a0009bb20",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\9b7fa109-2889-40b6-9ba0-4f995573548a",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "29065d77a3580e3009543ca2e425ab4fab1c5398950372e5e3077ce149e153ce",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\aa0011a6-ffe9-473e-b6fc-dde0a95cfb85",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "ba95d19a30f4f40bbf2577294e9dd35e60040e7ab1068499a24ef507a759eb77",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\8116c5b6-c0da-49ab-a29b-625260b68c1d",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "3c657cf3eb260214ef028c38f39082ee784d2df75d794c92214e8338899916eb",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\bf4bb3e9-e37a-4712-8ede-f3b8d62b4290",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e3a50b58955411f6955bf9408673bae5f86f3d58b0e0194ae56f4cb3bff26507",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\6de4b4b9-6f56-4df5-8320-53e8e75d365d",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "7984ca55eec3ffbd72e17a05fdf9c69127a3d73cc859e491456f70fd6a6f612b",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\8fb0ba09-197a-4e00-8229-df48117fbd00",
+    "status": "already_completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "d291bfb72a7ce443ea0e29eed326a8657cd5aa9848562fd0f903553f4849602c",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\2501e609-8351-4184-a283-1e9321e50411",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a70a743e4b63af9f6ea176b21f032b89cffda16cb4af68de243ad05256999140",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\0c6bf904-a08d-4057-8c40-831738dfc789",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "af3a4f991255d648e94a7486f83e1ded26b0051595def05882fb5be4a75e439d",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\bd7aabf9-0eda-4352-a37b-bf1cffd9d432",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e6ac1a592e6cccc1aefa13ee95393740547dd3c0d9ced7816bbeb37733ec7a0b",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\dd3caebf-688e-436e-8cb0-733dad2fa46e",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "fd6cf75de554f7decbb1ac31d6d0755af0c27ce46572768147356de12faefa5a",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\e4caf25f-b0c9-4389-9bf8-7e42d34d6ee9",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "86d9c287382657ee5d0e1ff334b30007800c3c6e2c2d50c0a478cbca9f315d4e",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\e5393c25-7fa6-4270-9d64-03f1d243853e",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "315f8950f127951d57fcfa5db60e0fe30308f883ffdcc88497ed1c2fa06db1e3",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\7de7746f-7315-4804-b12f-ffd500f31cff",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "469e2d22d2473207a7ee96ab5747cebca346e05c1210cbbe0194c95bb93819af",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b109ecf9-155e-4194-9cf4-5e9509775cfe",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "052753de767630caa7e5b22f1452c1865fca822755e6889a86e29f2862541ef8",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\6ef6a2e9-0447-4cd3-8efe-24cf724436cd",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "243d89f6429b19fb9e9ec88772cd17ee3afe9eb35f97300ce91561c42aa94a51",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\efb90f86-bb0a-482e-abdf-ec0bd13cb755",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "baa2536efb4d780e0f22a7db95ecca58673a955c2c8aa40e90e5d5e600ed0518",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\0a5be854-de5a-41db-b62f-a2bb3f1a17c0",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "9cee7e3b7a81074b20ed13a27bdf967f908d8476ffbe9d3b8b5e4aa64abedf54",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f99770e2-a5fa-4737-82ac-fb76499681f8",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "efc9882bb1a081bf8b56066ec0096585e83378fa49d5d772a6b2a1313f107533",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\33e0b9a5-0d92-4fd6-8764-9c15a48f528f",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "8f140efe9bfe042e2d74fd74831dc20e0fb191c85d1aa3c596eeb74497449b47",
+    "conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\5e67bf1a-5395-4a9d-bb5a-ee26846dbf5b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e1956d592c5379da8465dd59b2cef6053872c651f30eec345f1783adff5b25b4",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c89f5260-4847-4abb-a56e-abd334152c8c",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "bbeeb5029abc3e98527a3b3852d5d9dca21670b676ea76e5a90a6392b4207094",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\25e71133-e065-4aff-b897-170efca30c27",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e0a342f45d1ecb6e3192b621aae12ff1cac1d52dec5a80e18746df03c2ff057e",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\261455ad-78a4-4712-9e69-ac3bb8b595b0",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "833738aad2407fc807cb3852c08cdd5a87293ffd97dbdba6deb3a8319f4d39a6",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\270e305d-be9e-4d40-8cdb-474b7c6749ab",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "6477cfa42e30898ffc141bfc77afda1e1b23c7d1d3d53b23988cf3a9e153d9d2",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\b3cd2781-8113-4baf-9d9b-d1b06619f019",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "04abf54ac021b509712139d9b0c6c4d133ca68814ed0a33b91fe96394c31aea5",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\7db75d2b-20a3-4275-bffb-21c06f5273df",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "9784019f7d6f9099ed6612c3c0aa8179372d196d4e4e1deb3b3ac882750a3a50",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\58f377df-9902-446d-9ef3-2f0bdc28efcb",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "64c085bbb108b4615744218a86a2306e4f9de460b155113d5afc9580a72ce7a5",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\79e6e9c6-43dc-41f5-b4cb-e9af2c0a55cb",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "184c2c432c3460607a343994b028b1c86aecc90356e7aded41e01153ab1f3e6e",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\ce658ee7-c720-48b3-b742-6e8c9ffb6722",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "243dfdf333747110b330e808ae3be4cb8863b6a87a6ff6718ff07e3aeb85d95f",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\9ea6384b-b5f8-4f5e-be85-a8bee3d5d16b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "45d1c0446152c9ce3d97b56a8045f8100287acae76bdf375970e3c0583b68986",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\eaca4b29-2982-4539-b925-f766f2b7c67a",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "209bd4e6ff6ae5ed294390ef0d21c01d024bf2cad76c165775224111e050b7d0",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\c9470499-99a0-4478-946d-52a234f8622a",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e3f9fb8e0ff0954a628f2d73bd1e12e4242cd9003d7d94112b75a4c0e07b04d8",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\e7a7fa83-80c6-4894-993c-f6ef79e5e492",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "e6c78be298e5f2f8a673961e7c57b12606591b5b1ce12e336263cedbbf9be3ef",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\f0e8c8e8-b6ed-4258-bc66-5783eea07d1b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "a4ecde0794bce13b5e8bc5c2086e6920905ff927f9db5d4beb8ffa457de86a69",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\3ede8d24-661c-44fe-87a3-a851f4526f4b",
+    "status": "completed",
+    "completed_iteration": 25
+  },
+  {
+    "base_config_hash": "9b7e416983bc8a786e1924f3d15a358fbf1197571cc0a6b928eb8c8d4f1f4833",
+    "conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ],
+    "run_dir": "results\\ablations\\runs\\cd54e163-1e7c-4b44-9394-82ec2a5327d8",
+    "status": "completed",
+    "completed_iteration": 25
+  }
+]

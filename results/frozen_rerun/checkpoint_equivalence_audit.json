@@ -1,0 +1,23 @@
+{
+  "main": {
+    "paired_runs": 4860,
+    "checkpoint_files_compared": 28404,
+    "missing_old_runs": 0,
+    "checkpoint_mismatch_runs": 0,
+    "examples": []
+  },
+  "family_specific": {
+    "paired_runs": 4680,
+    "checkpoint_files_compared": 27576,
+    "missing_old_runs": 0,
+    "checkpoint_mismatch_runs": 0,
+    "examples": []
+  },
+  "focused": {
+    "paired_runs": 864,
+    "checkpoint_files_compared": 5184,
+    "missing_old_runs": 0,
+    "checkpoint_mismatch_runs": 0,
+    "examples": []
+  }
+}

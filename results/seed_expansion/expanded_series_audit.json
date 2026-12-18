@@ -1,0 +1,63 @@
+{
+  "main": {
+    "planned_configurations": 4860,
+    "completed_run_records": 4860,
+    "unique_expected_hashes": 4860,
+    "unique_observed_hashes": 4860,
+    "manifest_hashes_match": true,
+    "termination_reasons": {
+      "step_limit": 4644,
+      "component_budget": 216
+    },
+    "component_cost_totals": {
+      "train": 13458708,
+      "calibration": 0,
+      "diagnostics": 172260,
+      "total": 13630968
+    },
+    "validation_errors": {},
+    "missing_or_incomplete_runs": 0,
+    "git_commits": {
+      "bcf6d816d9169f516d82c45195efac2a93eb6c89": 4860
+    },
+    "source_fingerprint_counts": {
+      "1ec8fe62a785679749286f7694bf30a78ecd406d9edca52ff65c5dbfa09fd54d": 2430,
+      "d09fe52a1d1f73bd6b8dc9d93cb4c02ac10aeb58ae5d997f98057348ad74c645": 2430
+    },
+    "environment_counts": {
+      "('3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]', 'Windows-11-10.0.26300-SP0')": 4860
+    },
+    "audit_passed": true
+  },
+  "family_specific": {
+    "planned_configurations": 4680,
+    "completed_run_records": 4680,
+    "unique_expected_hashes": 4680,
+    "unique_observed_hashes": 4680,
+    "manifest_hashes_match": true,
+    "termination_reasons": {
+      "step_limit": 4536,
+      "component_budget": 144
+    },
+    "component_cost_totals": {
+      "train": 12164472,
+      "calibration": 0,
+      "diagnostics": 137808,
+      "total": 12302280
+    },
+    "validation_errors": {},
+    "missing_or_incomplete_runs": 0,
+    "git_commits": {
+      "bcf6d816d9169f516d82c45195efac2a93eb6c89": 4680
+    },
+    "source_fingerprint_counts": {
+      "cf04363e78152f7061619d8571bf43d59456521fc8f09d9a7d0bc666a73c3ab8": 2329,
+      "47fe1df9278ff175c3fca42c6abc822d1d8be7beec558cd0bee1c79336f87777": 2340,
+      "1ec8fe62a785679749286f7694bf30a78ecd406d9edca52ff65c5dbfa09fd54d": 11
+    },
+    "environment_counts": {
+      "('3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]', 'Windows-11-10.0.26300-SP0')": 4680
+    },
+    "audit_passed": true
+  }
+}

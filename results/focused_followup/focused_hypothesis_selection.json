@@ -1,0 +1,57 @@
+{
+  "new_seeds": [
+    101,
+    107,
+    113,
+    127,
+    131,
+    149,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181
+  ],
+  "selected_learning_rates": {
+    "nonsmooth_2d_saddle_c25": 0.01,
+    "small_relu": 0.03,
+    "robust_phase_retrieval": 0.001,
+    "nonsmooth_2d_saddle_c0": 0.01,
+    "smooth_2d_saddle": 0.03
+  },
+  "selected_temperatures": {
+    "nonsmooth_2d_saddle_c0": 0.0001,
+    "nonsmooth_2d_saddle_c25": 0.0001,
+    "robust_phase_retrieval": 0.0001,
+    "small_relu": 0.001,
+    "smooth_2d_saddle": 0.0001
+  },
+  "source_batch_sizes": {
+    "smooth_2d_saddle": 1,
+    "small_relu": 4,
+    "nonsmooth_2d_saddle_c0": 1,
+    "nonsmooth_2d_saddle_c25": 1,
+    "robust_phase_retrieval": 4
+  },
+  "validation_selected_relative_intensities": {
+    "nonsmooth_2d_saddle_c25": 1.0,
+    "small_relu": 0.25,
+    "robust_phase_retrieval": 0.25,
+    "nonsmooth_2d_saddle_c0": 0.25,
+    "smooth_2d_saddle": 0.25
+  },
+  "scope": "focused",
+  "h2_h4_scope": "ReLU widths 4/8/16, batch sizes 4/16, rank-one train-only negative Hessian eigenspace; phase retrieval excluded because no negative curvature found at initialization.",
+  "hessian_rule": "Finite-difference symmetrized train-loss Hessian at initialization using 32 deterministically sampled training components; one-sided epsilon 1e-4; rank-one minimum eigenvector; no validation/test data used.",
+  "diagnostic_cost_rule": "Exact training-population mini-batch covariance costs N component gradients; Hessian estimate costs (parameter_dimension+1)*32 component gradients; both are included in per-run diagnostics and cost budgets.",
+  "primary_noise_selection_source": "results/main_series_runs/primary_noise_transfer_calibration.json; mean validation_loss only; test excluded.",
+  "additional_seed_batch": [
+    157,
+    163,
+    167,
+    173,
+    179,
+    181
+  ]
+}

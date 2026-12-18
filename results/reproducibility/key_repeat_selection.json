@@ -1,0 +1,28 @@
+{
+  "selection_rule": "For each study choose the learning rate minimizing mean SGD validation_loss at iteration 500 at the smallest family batch size, paired over six primary seeds; choose SGLD temperature from the existing validation-only transfer calibration at that rate and source batch. No test metrics are used.",
+  "source_batch_sizes": {
+    "smooth_2d_saddle": 1,
+    "small_relu": 4,
+    "nonsmooth_2d_saddle_c0": 1,
+    "nonsmooth_2d_saddle_c25": 1,
+    "robust_phase_retrieval": 4
+  },
+  "selected_learning_rates": {
+    "nonsmooth_2d_saddle_c25": 0.01,
+    "small_relu": 0.03,
+    "robust_phase_retrieval": 0.001,
+    "nonsmooth_2d_saddle_c0": 0.01,
+    "smooth_2d_saddle": 0.03
+  },
+  "selected_temperatures": {
+    "nonsmooth_2d_saddle_c0": 0.0001,
+    "nonsmooth_2d_saddle_c25": 0.0001,
+    "robust_phase_retrieval": 0.0001,
+    "small_relu": 0.001,
+    "smooth_2d_saddle": 0.0001
+  },
+  "legacy_method_mapping": {
+    "ANISOTROPIC_TRACE_MATCHED": "SGD_ISOTROPIC_TRACE_MATCHED"
+  },
+  "repeat_semantics": "Each seed/config is run twice with repetition=1,2. Repetition metadata distinguishes run records; optimizer/data seeds remain identical to test deterministic repeatability."
+}

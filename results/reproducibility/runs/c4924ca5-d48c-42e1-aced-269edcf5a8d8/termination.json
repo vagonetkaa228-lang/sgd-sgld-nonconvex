@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "experiment_id": "c4924ca5-d48c-42e1-aced-269edcf5a8d8",
+  "termination_reason": "component_budget",
+  "attempted_iteration": 40,
+  "component_cost": {
+    "train": 7995,
+    "calibration": 0,
+    "diagnostics": 205,
+    "total": 8200
+  },
+  "productive_exit": {
+    "event_observed": false,
+    "first_detection_iteration": null,
+    "post_escape": {}
+  },
+  "last_valid_iteration": 39
+}

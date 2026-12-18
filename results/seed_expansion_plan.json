@@ -1,0 +1,62 @@
+{
+  "focused": {
+    "added_seeds": [
+      157,
+      163,
+      167,
+      173,
+      179,
+      181
+    ],
+    "added_configurations": 432
+  },
+  "ablations": {
+    "added_seeds": [
+      59,
+      67,
+      73,
+      79
+    ],
+    "added_configurations": 120
+  },
+  "full_grids": {
+    "main": {
+      "original_seeds": [
+        11,
+        23,
+        37,
+        53,
+        71,
+        89
+      ],
+      "added_seeds": [
+        191,
+        193,
+        197,
+        199,
+        211,
+        223
+      ],
+      "added_configurations": 2430
+    },
+    "final": {
+      "original_seeds": [
+        11,
+        23,
+        37,
+        53,
+        71,
+        89
+      ],
+      "added_seeds": [
+        191,
+        193,
+        197,
+        199,
+        211,
+        223
+      ],
+      "added_configurations": 2340
+    }
+  }
+}

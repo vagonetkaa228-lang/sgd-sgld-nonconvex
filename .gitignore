@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Исходные данные и сгенерированные артефакты экспериментов
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+results/figures/*
+results/checkpoints/*
+results/runs/
+results/*.csv
+!results/figures/.gitkeep
+!results/checkpoints/.gitkeep
+
+# Готовые графики, на которые ссылается README
+!results/figures/full_series/
+results/figures/full_series/*
+!results/figures/full_series/metrics_*.png
+!results/figures/full_series/parameters_*.png
+!results/figures/full_series/visualization_manifest.json
+
+# Отдельные запуски содержат повторяющиеся журналы, checkpoints и RNG state.
+# Сводки, отчёты и манифесты в родительских каталогах остаются доступными.
+results/*_runs/*/
+results/ablations/runs/
+results/focused_followup/runs/
+results/frozen_rerun/family_specific_runs/
+results/frozen_rerun/focused_runs/
+results/frozen_rerun/main_runs/
+
+# Артефакты экспериментов
+*.pt
+*.pth
+*.ckpt
+*.log
+wandb/
+.private/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Тесты и кэши
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# other
+.private/

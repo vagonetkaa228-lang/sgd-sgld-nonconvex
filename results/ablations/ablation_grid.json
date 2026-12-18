@@ -1,0 +1,990 @@
+[
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 4,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 8,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_hidden_width",
+    "value": 16,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 1,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "relu_depth",
+    "value": 2,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.0,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.02,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.05,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "noise_scale",
+    "value": 0.1,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.0,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.05,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.1,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "outlier_fraction",
+    "value": 0.2,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 8,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 16,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "phase_retrieval_dimension",
+    "value": 32,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 1,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 4,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 11,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 11,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 23,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 23,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 37,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 37,
+    "method": "SGLD",
+    "temperature": 0.001
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 53,
+    "method": "SGD"
+  },
+  {
+    "ablation": "batch_size",
+    "value": 16,
+    "seed": 53,
+    "method": "SGLD",
+    "temperature": 0.001
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "planned_runs": 200,
+  "completed_runs": 200,
+  "unique_scenarios": 100,
+  "paired_repetitions": 100,
+  "repeat_pair_metric_mismatches": 0,
+  "repeat_pair_checkpoint_mismatches": 0,
+  "checkpoint_files_per_pair_compared": 572,
+  "matched_family_grid_runs": 200,
+  "family_grid_metric_mismatches": 0,
+  "family_grid_checkpoint_mismatches": 0,
+  "family_checkpoint_files_compared": 1144,
+  "termination_reasons": {
+    "step_limit": 184,
+    "component_budget": 16
+  },
+  "component_cost_totals": {
+    "train": 351608,
+    "calibration": 0,
+    "diagnostics": 5104,
+    "total": 356712
+  },
+  "cost_audit_errors": 0,
+  "heldout_policy_violations": 0,
+  "method_counts": {
+    "SGD_ISOTROPIC_TRACE_MATCHED": 40,
+    "SGLD": 40,
+    "SGD": 40,
+    "SGLD_EARLY_SCHEDULE": 40,
+    "FULL_BATCH_TRACE_MATCHED": 40
+  },
+  "study_counts": {
+    "nonsmooth_2d_saddle_c0": 40,
+    "smooth_2d_saddle": 40,
+    "small_relu": 40,
+    "robust_phase_retrieval": 40,
+    "nonsmooth_2d_saddle_c25": 40
+  },
+  "primary_validation_selection": {
+    "selection_rule": "For each study choose the learning rate minimizing mean SGD validation_loss at iteration 500 at the smallest family batch size, paired over six primary seeds; choose SGLD temperature from the existing validation-only transfer calibration at that rate and source batch. No test metrics are used.",
+    "source_batch_sizes": {
+      "smooth_2d_saddle": 1,
+      "small_relu": 4,
+      "nonsmooth_2d_saddle_c0": 1,
+      "nonsmooth_2d_saddle_c25": 1,
+      "robust_phase_retrieval": 4
+    },
+    "selected_learning_rates": {
+      "nonsmooth_2d_saddle_c25": 0.01,
+      "small_relu": 0.03,
+      "robust_phase_retrieval": 0.001,
+      "nonsmooth_2d_saddle_c0": 0.01,
+      "smooth_2d_saddle": 0.03
+    },
+    "selected_temperatures": {
+      "nonsmooth_2d_saddle_c0": 0.0001,
+      "nonsmooth_2d_saddle_c25": 0.0001,
+      "robust_phase_retrieval": 0.0001,
+      "small_relu": 0.001,
+      "smooth_2d_saddle": 0.0001
+    },
+    "legacy_method_mapping": {
+      "ANISOTROPIC_TRACE_MATCHED": "SGD_ISOTROPIC_TRACE_MATCHED"
+    },
+    "repeat_semantics": "Each seed/config is run twice with repetition=1,2. Repetition metadata distinguishes run records; optimizer/data seeds remain identical to test deterministic repeatability."
+  },
+  "mean_final_metrics_by_study_method": [
+    {
+      "study": "nonsmooth_2d_saddle_c0",
+      "method": "FULL_BATCH_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.24736688708372853,
+      "mean_final_test_loss": -0.24736688708372853
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c0",
+      "method": "SGD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.24554860458235533,
+      "mean_final_test_loss": -0.24554860458235533
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c0",
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.2433775616200963,
+      "mean_final_test_loss": -0.2433775616200963
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c0",
+      "method": "SGLD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.24518864040671015,
+      "mean_final_test_loss": -0.24518864040671015
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c0",
+      "method": "SGLD_EARLY_SCHEDULE",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.24606862381061334,
+      "mean_final_test_loss": -0.24606862381061334
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c25",
+      "method": "FULL_BATCH_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.21859694763635779,
+      "mean_final_test_loss": -0.21859694763635779
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c25",
+      "method": "SGD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.21466735225209366,
+      "mean_final_test_loss": -0.21466735225209366
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c25",
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.21606371397670507,
+      "mean_final_test_loss": -0.21606371397670507
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c25",
+      "method": "SGLD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.2153952763826825,
+      "mean_final_test_loss": -0.2153952763826825
+    },
+    {
+      "study": "nonsmooth_2d_saddle_c25",
+      "method": "SGLD_EARLY_SCHEDULE",
+      "n_runs": 8,
+      "mean_final_validation_loss": -0.21303989987708732,
+      "mean_final_test_loss": -0.21303989987708732
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "method": "FULL_BATCH_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.006136711765266591,
+      "mean_final_test_loss": 0.00454862048061116
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "method": "SGD",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.006140899651765468,
+      "mean_final_test_loss": 0.004565597702750465
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.006144221603246987,
+      "mean_final_test_loss": 0.004564269216850432
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "method": "SGLD",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.006684593397785214,
+      "mean_final_test_loss": 0.0049655621669062715
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "method": "SGLD_EARLY_SCHEDULE",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.0066612098088277335,
+      "mean_final_test_loss": 0.004916798417747121
+    },
+    {
+      "study": "small_relu",
+      "method": "FULL_BATCH_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.1650848549859495,
+      "mean_final_test_loss": 0.1342966828995046
+    },
+    {
+      "study": "small_relu",
+      "method": "SGD",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.13122464406252793,
+      "mean_final_test_loss": 0.10008050081415584
+    },
+    {
+      "study": "small_relu",
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.13153692189396726,
+      "mean_final_test_loss": 0.10036408491684422
+    },
+    {
+      "study": "small_relu",
+      "method": "SGLD",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.13376568719822146,
+      "mean_final_test_loss": 0.10209815206026682
+    },
+    {
+      "study": "small_relu",
+      "method": "SGLD_EARLY_SCHEDULE",
+      "n_runs": 8,
+      "mean_final_validation_loss": 0.1281887331157131,
+      "mean_final_test_loss": 0.09836409344061307
+    },
+    {
+      "study": "smooth_2d_saddle",
+      "method": "FULL_BATCH_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -6.24991274739074,
+      "mean_final_test_loss": -6.24991274739074
+    },
+    {
+      "study": "smooth_2d_saddle",
+      "method": "SGD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -6.249908289134409,
+      "mean_final_test_loss": -6.249908289134409
+    },
+    {
+      "study": "smooth_2d_saddle",
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "n_runs": 8,
+      "mean_final_validation_loss": -6.249848020842306,
+      "mean_final_test_loss": -6.249848020842306
+    },
+    {
+      "study": "smooth_2d_saddle",
+      "method": "SGLD",
+      "n_runs": 8,
+      "mean_final_validation_loss": -6.249829716386875,
+      "mean_final_test_loss": -6.249829716386875
+    },
+    {
+      "study": "smooth_2d_saddle",
+      "method": "SGLD_EARLY_SCHEDULE",
+      "n_runs": 8,
+      "mean_final_validation_loss": -6.249860378764749,
+      "mean_final_test_loss": -6.249860378764749
+    }
+  ],
+  "interpretation": "Each selected seed/config was executed twice with identical optimization/data seeds. Exact repeatability is a determinism check, not 200 independent statistical replicates."
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "experiment_id": "cca32545-f1cf-4e7c-b7d4-06f56a7272f4",
+  "benchmark": "small_relu",
+  "config": {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "batch_sizes": [
+      4,
+      16
+    ],
+    "main_series_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "train_samples": 128,
+    "test_samples": 64,
+    "strict_saddle_proxy": false,
+    "step_limit": 500,
+    "learning_rate": 0.03,
+    "batch_size": 4,
+    "seed": 37,
+    "method": "FULL_BATCH_TRACE_MATCHED",
+    "temperature": null,
+    "control_type": "full_batch_trace_matched",
+    "measurement_iterations": [
+      0,
+      25,
+      50,
+      100,
+      200,
+      500
+    ],
+    "component_budget": {
+      "train": 8000,
+      "calibration": 1000,
+      "diagnostics": 1000,
+      "total": 10000
+    },
+    "productive_exit": {
+      "delta": 0.02,
+      "post_escape_windows": [
+        25,
+        100
+      ]
+    },
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "repetition": 1,
+    "target_update_covariance_trace": 3.138337978719039e-06,
+    "diagnostics_component_evals": 102
+  },
+  "config_hash": "0ff286ff4900df04108dad9cc84a82d103a9d930b28a3705561556b8642853ea",
+  "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+  "git_worktree_dirty": true,
+  "source_fingerprint": "aefaef83c3d2921114cc9f1511cac8da6bff29dfeb5a56ece4c7d6e488cf3f2f",
+  "python_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "pytest": "8.2.0",
+    "PyYAML": "6.0.1"
+  }
+}

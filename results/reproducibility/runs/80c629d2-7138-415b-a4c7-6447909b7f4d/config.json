@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "experiment_id": "80c629d2-7138-415b-a4c7-6447909b7f4d",
+  "benchmark": "smooth_quartic_saddle",
+  "config": {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "batch_sizes": [
+      1,
+      2
+    ],
+    "main_series_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "strict_saddle_proxy": true,
+    "step_limit": 500,
+    "learning_rate": 0.03,
+    "batch_size": 1,
+    "seed": 11,
+    "method": "SGD",
+    "temperature": null,
+    "control_type": "natural_minibatch",
+    "measurement_iterations": [
+      0,
+      25,
+      50,
+      100,
+      200,
+      500
+    ],
+    "component_budget": {
+      "train": 8000,
+      "calibration": 1000,
+      "diagnostics": 1000,
+      "total": 10000
+    },
+    "productive_exit": {
+      "delta": 0.02,
+      "post_escape_windows": [
+        25,
+        100
+      ]
+    },
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "repetition": 2
+  },
+  "config_hash": "c5bad6c59bf54dfba2a4c2a3874ebf6b7f4e6caa328945499f7e191265054034",
+  "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+  "git_worktree_dirty": true,
+  "source_fingerprint": "aefaef83c3d2921114cc9f1511cac8da6bff29dfeb5a56ece4c7d6e488cf3f2f",
+  "python_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "pytest": "8.2.0",
+    "PyYAML": "6.0.1"
+  }
+}

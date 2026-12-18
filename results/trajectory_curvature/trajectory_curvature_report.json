@@ -1,0 +1,6510 @@
+{
+  "analysis": "finite-difference symmetrized train-loss Hessian at saved ReLU and phase-retrieval checkpoints",
+  "run_count": 288,
+  "checkpoint_observation_count": 1728,
+  "seed_count": 12,
+  "iterations": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "benchmark_run_counts": {
+    "small_relu": 216,
+    "robust_phase_retrieval": 72
+  },
+  "train_only": true,
+  "test_used_for_analysis": false,
+  "train_sample_count": 32,
+  "epsilon": 0.0001,
+  "negative_curvature_tolerance": 1e-06,
+  "component_gradient_evaluations": 3027456,
+  "aggregate_summaries": [
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301074,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555859,
+          0.11843669863046288
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234299086,
+        "sd": 0.04431603331305974,
+        "normal_approx_ci95": [
+          0.06828838605553363,
+          0.1184366986304481
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 8.294650143021586e-16,
+        "normal_approx_ci95": [
+          0.9999999999999998,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234299257,
+        "sd": 0.04431603331303519,
+        "normal_approx_ci95": [
+          0.06828838605554922,
+          0.11843669863043592
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.871843528548908e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234299503,
+        "sd": 0.04431603331304373,
+        "normal_approx_ci95": [
+          0.06828838605554685,
+          0.1184366986304432
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.124030302057384e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300877,
+        "sd": 0.04431603331303537,
+        "normal_approx_ci95": [
+          0.06828838605556532,
+          0.11843669863045221
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.6553443660164365e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234299857,
+        "sd": 0.044316033313044505,
+        "normal_approx_ci95": [
+          0.06828838605554995,
+          0.11843669863044719
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 5.661048867003676e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301072,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555858,
+          0.11843669863046287
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234304144,
+        "sd": 0.0443160333130511,
+        "normal_approx_ci95": [
+          0.0682883860555891,
+          0.11843669863049378
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000004,
+        "sd": 8.888090043870868e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300939,
+        "sd": 0.04431603331307125,
+        "normal_approx_ci95": [
+          0.06828838605554564,
+          0.11843669863047314
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 8.428659627261808e-16,
+        "normal_approx_ci95": [
+          0.9999999999999998,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234296587,
+        "sd": 0.04431603331301613,
+        "normal_approx_ci95": [
+          0.0682883860555333,
+          0.11843669863039843
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 6.53395854982667e-16,
+        "normal_approx_ci95": [
+          0.9999999999999997,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300599,
+        "sd": 0.04431603331304211,
+        "normal_approx_ci95": [
+          0.06828838605555873,
+          0.11843669863045325
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 8.448577716385103e-16,
+        "normal_approx_ci95": [
+          0.9999999999999998,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300716,
+        "sd": 0.04431603331302839,
+        "normal_approx_ci95": [
+          0.06828838605556767,
+          0.11843669863044665
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 7.669967768772573e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301074,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555859,
+          0.11843669863046288
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234296915,
+        "sd": 0.044316033313016825,
+        "normal_approx_ci95": [
+          0.0682883860555362,
+          0.1184366986304021
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 6.753223014464259e-16,
+        "normal_approx_ci95": [
+          0.9999999999999997,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.0933625423430154,
+        "sd": 0.04431603331305325,
+        "normal_approx_ci95": [
+          0.06828838605556184,
+          0.11843669863046896
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 8.862839737044522e-16,
+        "normal_approx_ci95": [
+          0.9999999999999997,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09337911236119589,
+        "sd": 0.044323062942295405,
+        "normal_approx_ci95": [
+          0.06830097868657377,
+          0.11845724603581802
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999929202252454,
+        "sd": 2.4525059162872626e-05,
+        "normal_approx_ci95": [
+          0.9999790438667261,
+          1.000006796583765
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09337240746337117,
+        "sd": 0.04639564369257066,
+        "normal_approx_ci95": [
+          0.06712160083574216,
+          0.11962321409100017
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9915666029971413,
+        "sd": 0.0259798413146868,
+        "normal_approx_ci95": [
+          0.9768671239881338,
+          1.0062660820061486
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.08590223021097732,
+        "sd": 0.03663280077138872,
+        "normal_approx_ci95": [
+          0.06517527197217673,
+          0.1066291884497779
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8592758121005879,
+        "sd": 0.3155371328048242,
+        "normal_approx_ci95": [
+          0.6807438725076838,
+          1.037807751693492
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301074,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555859,
+          0.11843669863046288
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09526626486201824,
+        "sd": 0.04495633798454469,
+        "normal_approx_ci95": [
+          0.0698298221016047,
+          0.12070270762243178
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9990351986286816,
+        "sd": 0.0031257016306136818,
+        "normal_approx_ci95": [
+          0.9972666664443972,
+          1.000803730812966
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09519609003264913,
+        "sd": 0.044956839213329075,
+        "normal_approx_ci95": [
+          0.06975936367535347,
+          0.12063281638994479
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9990820884667766,
+        "sd": 0.003134105660017895,
+        "normal_approx_ci95": [
+          0.9973088012552261,
+          1.0008553756783272
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.08763288703193879,
+        "sd": 0.03877651173226207,
+        "normal_approx_ci95": [
+          0.06569301013481972,
+          0.10957276392905786
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.971053499849576,
+        "sd": 0.0763508086782295,
+        "normal_approx_ci95": [
+          0.9278539631052191,
+          1.014253036593933
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09337240746337964,
+        "sd": 0.046395643692565006,
+        "normal_approx_ci95": [
+          0.06712160083575384,
+          0.11962321409100544
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9915666029972069,
+        "sd": 0.02597984131446668,
+        "normal_approx_ci95": [
+          0.976867123988324,
+          1.0062660820060898
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 4,
+      "method": "SGLD_EARLY_SCHEDULE",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.08594276658329097,
+        "sd": 0.03665451013525512,
+        "normal_approx_ci95": [
+          0.06520352511555963,
+          0.10668200805102232
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8594058750718293,
+        "sd": 0.31560002551554756,
+        "normal_approx_ci95": [
+          0.6808383505779283,
+          1.0379733995657303
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301072,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555858,
+          0.11843669863046287
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -8.46982177370449,
+        "sd": 29.649855460301787,
+        "normal_approx_ci95": [
+          -25.245806764514448,
+          8.306163217105466
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.08333333333333333,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          -0.08,
+          0.24666666666666665
+        ]
+      },
+      "negative_curvature_prevalence": 0.08333333333333333,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9300086609452095,
+        "sd": 0.24245711066535483,
+        "normal_approx_ci95": [
+          0.7928256363978197,
+          1.0671916854925994
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234298919,
+        "sd": 0.04431603331304403,
+        "normal_approx_ci95": [
+          0.06828838605554084,
+          0.11843669863043753
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 8.233634315563857e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300893,
+        "sd": 0.04431603331306173,
+        "normal_approx_ci95": [
+          0.06828838605555057,
+          0.1184366986304673
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 6.661338147750939e-16,
+        "normal_approx_ci95": [
+          0.9999999999999997,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301093,
+        "sd": 0.044316033313058556,
+        "normal_approx_ci95": [
+          0.06828838605555437,
+          0.11843669863046749
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 8.773891424137969e-16,
+        "normal_approx_ci95": [
+          0.9999999999999998,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGD_RELATIVE_ISOTROPIC",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234300773,
+        "sd": 0.04431603331303775,
+        "normal_approx_ci95": [
+          0.06828838605556294,
+          0.11843669863045252
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.456324602911144e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234301074,
+        "sd": 0.04431603331305075,
+        "normal_approx_ci95": [
+          0.06828838605555859,
+          0.11843669863046288
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 1.2335699240474351e-15,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.0932937419319222,
+        "sd": 0.04435028504195007,
+        "normal_approx_ci95": [
+          0.06820020590446783,
+          0.11838727795937658
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999718687953599,
+        "sd": 9.744935142932751e-05,
+        "normal_approx_ci95": [
+          0.9999167316342654,
+          1.0000270059564544
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09336254234302595,
+        "sd": 0.04431603331306264,
+        "normal_approx_ci95": [
+          0.06828838605556707,
+          0.11843669863048482
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 9.161251294751594e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09337911236118424,
+        "sd": 0.04432306294229606,
+        "normal_approx_ci95": [
+          0.06830097868656175,
+          0.11845724603580672
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999929202252454,
+        "sd": 2.4525059161986897e-05,
+        "normal_approx_ci95": [
+          0.9999790438667265,
+          1.0000067965837642
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.09337240746337455,
+        "sd": 0.046395643692579154,
+        "normal_approx_ci95": [
+          0.06712160083574074,
+          0.11962321409100836
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9915666029972018,
+        "sd": 0.025979841314477368,
+        "normal_approx_ci95": [
+          0.9768671239883129,
+          1.0062660820060907
+        ]
+      }
+    },
+    {
+      "study": "robust_phase_retrieval",
+      "hidden_width": null,
+      "dimension": 16,
+      "parameter_dimension": 16,
+      "batch_size": 16,
+      "method": "SGLD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": 0.08590223021095794,
+        "sd": 0.03663280077139894,
+        "normal_approx_ci95": [
+          0.06517527197215157,
+          0.10662918844976431
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 0.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "negative_curvature_prevalence": 0.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8592758121009666,
+        "sd": 0.31553713280401324,
+        "normal_approx_ci95": [
+          0.6807438725085213,
+          1.0378077516934119
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516286,
+        "sd": 0.011592251463604805,
+        "normal_approx_ci95": [
+          -0.07498334751812841,
+          -0.06186548009219731
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.218390348456827e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.0746592133518238,
+        "sd": 0.02716205418826383,
+        "normal_approx_ci95": [
+          -0.09002759226321437,
+          -0.05929083444043322
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8462092305397718,
+        "sd": 0.29776466801258017,
+        "normal_approx_ci95": [
+          0.6777330095321936,
+          1.01468545154735
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.0669683374746086,
+        "sd": 0.012575501766413444,
+        "normal_approx_ci95": [
+          -0.07408359741804135,
+          -0.05985307753117586
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8933405958906402,
+        "sd": 0.20010536842586288,
+        "normal_approx_ci95": [
+          0.7801203253302182,
+          1.0065608664510621
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06608817065494285,
+        "sd": 0.012575474821741478,
+        "normal_approx_ci95": [
+          -0.07320341535299225,
+          -0.05897292595689344
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8965796595253148,
+        "sd": 0.17399836512562045,
+        "normal_approx_ci95": [
+          0.7981308166403597,
+          0.99502850241027
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06468072334453735,
+        "sd": 0.01324479077926245,
+        "normal_approx_ci95": [
+          -0.07217466919586946,
+          -0.05718677749320525
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8671616127996086,
+        "sd": 0.20213811978950597,
+        "normal_approx_ci95": [
+          0.7527912048831316,
+          0.9815320207160856
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.05841768546410927,
+        "sd": 0.012426723319543939,
+        "normal_approx_ci95": [
+          -0.06544876607671929,
+          -0.05138660485149925
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.6156028953028917,
+        "sd": 0.3733054676082493,
+        "normal_approx_ci95": [
+          0.4043854433335815,
+          0.8268203472722019
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516286,
+        "sd": 0.011592251463604807,
+        "normal_approx_ci95": [
+          -0.07498334751812841,
+          -0.061865480092197306
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.218390348456827e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07468560217900867,
+        "sd": 0.02715296028497662,
+        "normal_approx_ci95": [
+          -0.09004883573023861,
+          -0.05932236862777873
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8494889505715256,
+        "sd": 0.2957393283076302,
+        "normal_approx_ci95": [
+          0.6821586733793236,
+          1.0168192277637276
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06696788247012729,
+        "sd": 0.012605169485887429,
+        "normal_approx_ci95": [
+          -0.0740999285060681,
+          -0.05983583643418649
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8921438146354554,
+        "sd": 0.20078652718478415,
+        "normal_approx_ci95": [
+          0.7785381422260659,
+          1.005749487044845
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06620705687297994,
+        "sd": 0.01249419579084094,
+        "normal_approx_ci95": [
+          -0.07327631363006684,
+          -0.05913780011589303
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8971631833010307,
+        "sd": 0.17239653229067903,
+        "normal_approx_ci95": [
+          0.7996206626621568,
+          0.9947057039399047
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.08520927803435067,
+        "sd": 0.052972866660651104,
+        "normal_approx_ci95": [
+          -0.11518149888409829,
+          -0.05523705718460307
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          3.898307124343016,
+          4.601692875656984
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7068423156650834,
+        "sd": 0.369129470435208,
+        "normal_approx_ci95": [
+          0.49798765652592386,
+          0.915696974804243
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.24231588437853227,
+        "sd": 0.6356184484115616,
+        "normal_approx_ci95": [
+          -0.6019508770249935,
+          0.11731910826792893
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5181480923663834,
+        "sd": 0.41006301693556996,
+        "normal_approx_ci95": [
+          0.2861330990181712,
+          0.7501630857145956
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516284,
+        "sd": 0.011592251463604805,
+        "normal_approx_ci95": [
+          -0.0749833475181284,
+          -0.0618654800921973
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.218390348456827e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06754103437810428,
+        "sd": 0.012636925645246261,
+        "normal_approx_ci95": [
+          -0.07469104815265626,
+          -0.060391020603552316
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9305214984864928,
+        "sd": 0.13212225204548317,
+        "normal_approx_ci95": [
+          0.8557662970577815,
+          1.005276699915204
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07349043277282478,
+        "sd": 0.027715755099275752,
+        "normal_approx_ci95": [
+          -0.08917209746683817,
+          -0.0578087680788114
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7239679252235397,
+        "sd": 0.38861190282372576,
+        "normal_approx_ci95": [
+          0.5040900422520803,
+          0.9438458081949991
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.066138204621957,
+        "sd": 0.012499693431621677,
+        "normal_approx_ci95": [
+          -0.07321057196214088,
+          -0.05906583728177312
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.897990457103416,
+        "sd": 0.1700328899358975,
+        "normal_approx_ci95": [
+          0.8017852930233471,
+          0.9941956211834848
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.12295868278406608,
+        "sd": 0.20531320950155577,
+        "normal_approx_ci95": [
+          -0.23912556682249714,
+          -0.006791798745635
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7763883296663926,
+        "sd": 0.31372683895761133,
+        "normal_approx_ci95": [
+          0.5988806602406891,
+          0.9538959990920961
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.05792646944851489,
+        "sd": 0.012561450617075441,
+        "normal_approx_ci95": [
+          -0.06503377920579198,
+          -0.05081915969123781
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5546858028313225,
+        "sd": 0.3870332396805116,
+        "normal_approx_ci95": [
+          0.3357011326187437,
+          0.7736704730439014
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516287,
+        "sd": 0.011592251463604805,
+        "normal_approx_ci95": [
+          -0.07498334751812842,
+          -0.06186548009219733
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.218390348456827e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.39951064644797474,
+        "sd": 1.1224327043373215,
+        "normal_approx_ci95": [
+          -1.034586733964439,
+          0.23556544106848953
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.166666666666667,
+        "sd": 0.3892494720807615,
+        "normal_approx_ci95": [
+          3.9464280449286746,
+          4.38690528840466
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7921516576182673,
+        "sd": 0.38357415533958567,
+        "normal_approx_ci95": [
+          0.575124148615564,
+          1.0091791666209706
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06714880314135863,
+        "sd": 0.012542689381937996,
+        "normal_approx_ci95": [
+          -0.07424549773056191,
+          -0.060052108552155335
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8996447745013162,
+        "sd": 0.19759494535987734,
+        "normal_approx_ci95": [
+          0.7878449095051623,
+          1.01144463949747
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.27035082289963525,
+        "sd": 0.7035127222263404,
+        "normal_approx_ci95": [
+          -0.6684006172642253,
+          0.1276989714649548
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8356758863809647,
+        "sd": 0.3160672849821239,
+        "normal_approx_ci95": [
+          0.6568439849558305,
+          1.0145077878060988
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.15921451609216847,
+        "sd": 0.3324329460703938,
+        "normal_approx_ci95": [
+          -0.34730616197538583,
+          0.028877129791048894
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.166666666666667,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          3.9464280449286746,
+          4.38690528840466
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7855026644606746,
+        "sd": 0.3106520368255892,
+        "normal_approx_ci95": [
+          0.6097347281168264,
+          0.9612706008045229
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.1151296382804175,
+        "sd": 0.193127838512783,
+        "normal_approx_ci95": [
+          -0.22440199964271604,
+          -0.005857276918118964
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5146325060701525,
+        "sd": 0.3787452700774288,
+        "normal_approx_ci95": [
+          0.3003371961093215,
+          0.7289278160309836
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516286,
+        "sd": 0.011592251463604807,
+        "normal_approx_ci95": [
+          -0.07498334751812841,
+          -0.061865480092197306
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 7.218390348456827e-16,
+        "normal_approx_ci95": [
+          0.9999999999999994,
+          1.0000000000000002
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.5887414510015582,
+        "sd": 1.7778101993822335,
+        "normal_approx_ci95": [
+          -1.594632264239325,
+          0.4171493622362087
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.166666666666667,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          3.9464280449286746,
+          4.38690528840466
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7924933226644021,
+        "sd": 0.3830586368037081,
+        "normal_approx_ci95": [
+          0.5757574957318508,
+          1.0092291495969534
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.0671482932252613,
+        "sd": 0.012558242151001679,
+        "normal_approx_ci95": [
+          -0.07425378762196203,
+          -0.060042798828560555
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8993548684121194,
+        "sd": 0.19750376845403309,
+        "normal_approx_ci95": [
+          0.787606591606876,
+          1.0111031452173629
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.27052186314355725,
+        "sd": 0.7034571836960865,
+        "normal_approx_ci95": [
+          -0.6685402336264625,
+          0.12749650733934803
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8352572049560051,
+        "sd": 0.31606183934629256,
+        "normal_approx_ci95": [
+          0.6564283846893978,
+          1.0140860252226123
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07948280135629769,
+        "sd": 0.05807191023792479,
+        "normal_approx_ci95": [
+          -0.11234007770435492,
+          -0.04662552500824046
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7578985755986221,
+        "sd": 0.32016183217145555,
+        "normal_approx_ci95": [
+          0.5767499660099571,
+          0.939047185187287
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.058615277892683226,
+        "sd": 0.012269132692737088,
+        "normal_approx_ci95": [
+          -0.06555719321430073,
+          -0.05167336257106573
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.083333333333333,
+        "sd": 0.2886751345948129,
+        "normal_approx_ci95": [
+          3.9199999999999995,
+          4.246666666666666
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5206523859702149,
+        "sd": 0.36905246803143765,
+        "normal_approx_ci95": [
+          0.3118412950424295,
+          0.7294634768980003
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06842441380516286,
+        "sd": 0.011592251463604807,
+        "normal_approx_ci95": [
+          -0.07498334751812841,
+          -0.061865480092197306
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 7.171668884406413e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06761555564725172,
+        "sd": 0.012643141473282486,
+        "normal_approx_ci95": [
+          -0.07476908635759384,
+          -0.060462024936909595
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9315988032281789,
+        "sd": 0.13059234646775367,
+        "normal_approx_ci95": [
+          0.8577092273686617,
+          1.005488379087696
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06714284675811215,
+        "sd": 0.012553920575128025,
+        "normal_approx_ci95": [
+          -0.07424589599307879,
+          -0.060039797523145505
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.897860334957259,
+        "sd": 0.19967451810651035,
+        "normal_approx_ci95": [
+          0.7848838409137385,
+          1.0108368290007796
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06591515341952836,
+        "sd": 0.01289995659191565,
+        "normal_approx_ci95": [
+          -0.07321399096218781,
+          -0.05861631587686891
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8992770519793924,
+        "sd": 0.18113177570806482,
+        "normal_approx_ci95": [
+          0.7967921021048232,
+          1.0017620018539617
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06393078072621862,
+        "sd": 0.012960630243196507,
+        "normal_approx_ci95": [
+          -0.0712639476187998,
+          -0.05659761383363744
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8301018979320626,
+        "sd": 0.2264944388072935,
+        "normal_approx_ci95": [
+          0.7019506052210254,
+          0.9582531906430998
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "dimension": null,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.05849374405412621,
+        "sd": 0.012390713102415966,
+        "normal_approx_ci95": [
+          -0.06550444996835486,
+          -0.051483038139897554
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 4.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          4.0,
+          4.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5329381029850351,
+        "sd": 0.38097440606206107,
+        "normal_approx_ci95": [
+          0.3173815406086321,
+          0.748494665361438
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.8882309910831028,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247401
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.778066346728654e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07581657414153369,
+        "sd": 0.012687993983953304,
+        "normal_approx_ci95": [
+          -0.08299548254880325,
+          -0.06863766573426412
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9143130363802058,
+        "sd": 0.28785267349554966,
+        "normal_approx_ci95": [
+          0.7514450542211889,
+          1.0771810185392225
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.5788362859230881,
+        "sd": 1.4926759096111573,
+        "normal_approx_ci95": [
+          -1.4233971873854219,
+          0.26572461553924565
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.45226701686664544,
+        "normal_approx_ci95": [
+          7.994105845745124,
+          8.505894154254875
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7463913755810779,
+        "sd": 0.45010640409799735,
+        "normal_approx_ci95": [
+          0.4917197030825237,
+          1.001063048079632
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.2025467325119246,
+        "sd": 3.1681107052824977,
+        "normal_approx_ci95": [
+          -2.995074109658962,
+          0.589980644635113
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7311035280949332,
+        "sd": 0.42946425987003806,
+        "normal_approx_ci95": [
+          0.48811124817250906,
+          0.9740958080173573
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07202762688362786,
+        "sd": 0.010942683374345811,
+        "normal_approx_ci95": [
+          -0.07821903285162655,
+          -0.06583622091562917
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5825354258682262,
+        "sd": 0.45146449596904,
+        "normal_approx_ci95": [
+          0.32709534055648787,
+          0.8379755111799645
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -3.3566377562218395,
+        "sd": 7.816455982143405,
+        "normal_approx_ci95": [
+          -7.7792140623132084,
+          1.065938549869529
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.43003116905129996,
+        "sd": 0.43750125748955465,
+        "normal_approx_ci95": [
+          0.18249152964455365,
+          0.6775708084580463
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.888230991083103,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247401
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.778066346728654e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07617279073139482,
+        "sd": 0.012079420128973414,
+        "normal_approx_ci95": [
+          -0.08300736606524986,
+          -0.06933821539753979
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.3892494720807615,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9155786197734841,
+        "sd": 0.2882642151322199,
+        "normal_approx_ci95": [
+          0.7524777860132472,
+          1.078679453533721
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7297040975608375,
+        "sd": 3.9066915650104193,
+        "normal_approx_ci95": [
+          -3.9401229357264516,
+          0.4807147406047765
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.416666666666666,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          8.12531835556149,
+          8.708014977771843
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5964096717688576,
+        "sd": 0.4980006118210664,
+        "normal_approx_ci95": [
+          0.3146393002231964,
+          0.8781800433145188
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.982118748537684,
+        "sd": 3.145054410258716,
+        "normal_approx_ci95": [
+          -2.761600798708996,
+          0.7973633016336278
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7812622722595193,
+        "sd": 0.3849891362930427,
+        "normal_approx_ci95": [
+          0.5634341624151269,
+          0.9990903821039117
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07324646024285945,
+        "sd": 0.012747195875915994,
+        "normal_approx_ci95": [
+          -0.08045886527382498,
+          -0.06603405521189393
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5959687120539915,
+        "sd": 0.4587047016912865,
+        "normal_approx_ci95": [
+          0.33643209471398045,
+          0.8555053293940025
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -3.148005337852919,
+        "sd": 9.596471668036278,
+        "normal_approx_ci95": [
+          -8.577720328648054,
+          2.2817096529422165
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.3892494720807615,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.515635191014009,
+        "sd": 0.44602626130732015,
+        "normal_approx_ci95": [
+          0.26327207662321384,
+          0.7679983054048042
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.8882309910831023,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247399
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000004,
+        "sd": 7.101010324937277e-16,
+        "normal_approx_ci95": [
+          1.0,
+          1.0000000000000009
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.08747449679577578,
+        "sd": 0.04252101050720075,
+        "normal_approx_ci95": [
+          -0.1115330233210721,
+          -0.06341597027047946
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8595740651622878,
+        "sd": 0.33233209809705383,
+        "normal_approx_ci95": [
+          0.6715394793915345,
+          1.0476086509330413
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.5723201408640366,
+        "sd": 2.9672511935388646,
+        "normal_approx_ci95": [
+          -3.2512005507000805,
+          0.10656026897200732
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.5,
+        "sd": 0.674199862463242,
+        "normal_approx_ci95": [
+          8.118535517360854,
+          8.881464482639146
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5927014811045037,
+        "sd": 0.4491165984091957,
+        "normal_approx_ci95": [
+          0.3385898438952071,
+          0.8468131183138004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.18226588083227382,
+        "sd": 0.2582824869232122,
+        "normal_approx_ci95": [
+          -0.32840295491731475,
+          -0.0361288067472329
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.3892494720807615,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.638925455653116,
+        "sd": 0.45780105596983256,
+        "normal_approx_ci95": [
+          0.37990012401162776,
+          0.8979507872946042
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.12308370342160724,
+        "sd": 0.17041579746556246,
+        "normal_approx_ci95": [
+          -0.21950551783169633,
+          -0.02666188901151814
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5798339061943878,
+        "sd": 0.4589792657401445,
+        "normal_approx_ci95": [
+          0.3201419396194091,
+          0.8395258727693664
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06319674240558791,
+        "sd": 0.013458150086188456,
+        "normal_approx_ci95": [
+          -0.0708114076491421,
+          -0.05558207716203373
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.6533581037857084,
+        "sd": 0.386961668364618,
+        "normal_approx_ci95": [
+          0.43441392885725705,
+          0.8723022787141597
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.8882309910831026,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247399
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.778066346728654e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.19686613205351025,
+        "sd": 0.4102927231265706,
+        "normal_approx_ci95": [
+          -0.42901109391430703,
+          0.0352788298072865
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.38924947208076144,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8468730522121093,
+        "sd": 0.3565398721587459,
+        "normal_approx_ci95": [
+          0.6451416288677763,
+          1.0486044755564423
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.517544467769126,
+        "sd": 0.7994195366140907,
+        "normal_approx_ci95": [
+          -0.9698586507355254,
+          -0.06523028480272663
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.333333333333334,
+        "sd": 0.49236596391733095,
+        "normal_approx_ci95": [
+          8.054751063962003,
+          8.611915602704665
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5831422116052997,
+        "sd": 0.5121093151489575,
+        "normal_approx_ci95": [
+          0.29338908966864946,
+          0.8728953335419498
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6903128205286837,
+        "sd": 2.134573866910676,
+        "normal_approx_ci95": [
+          -1.8980616812613826,
+          0.5174360402040152
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7219706823392437,
+        "sd": 0.439145822456556,
+        "normal_approx_ci95": [
+          0.4735005427066273,
+          0.9704408219718601
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07269594879576023,
+        "sd": 0.011908473621208324,
+        "normal_approx_ci95": [
+          -0.07943380203758557,
+          -0.06595809555393489
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5786592490924475,
+        "sd": 0.4593159731358985,
+        "normal_approx_ci95": [
+          0.31877677237400365,
+          0.8385417258108914
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.06400259357265743,
+        "sd": 0.010179726532488106,
+        "normal_approx_ci95": [
+          -0.06976231606939004,
+          -0.058242871075924824
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.46378708253286266,
+        "sd": 0.41844984338240865,
+        "normal_approx_ci95": [
+          0.2270267954080561,
+          0.7005473696576692
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.8882309910831026,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247399
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.778066346728654e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07625525810296276,
+        "sd": 0.012016178318485882,
+        "normal_approx_ci95": [
+          -0.08305405101403496,
+          -0.06945646519189055
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9157029659334568,
+        "sd": 0.28794276988702816,
+        "normal_approx_ci95": [
+          0.7527840069420842,
+          1.0786219249248292
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.48686560413236935,
+        "sd": 0.7332121692778483,
+        "normal_approx_ci95": [
+          -0.901719442571931,
+          -0.07201176569280765
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.333333333333334,
+        "sd": 0.49236596391733095,
+        "normal_approx_ci95": [
+          8.054751063962003,
+          8.611915602704665
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5830129456757499,
+        "sd": 0.5125277246175033,
+        "normal_approx_ci95": [
+          0.29302308629618923,
+          0.8730028050553106
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6902524119543072,
+        "sd": 2.13460689901611,
+        "normal_approx_ci95": [
+          -1.8980199623600709,
+          0.5175151384514565
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.166666666666666,
+        "sd": 0.38924947208076155,
+        "normal_approx_ci95": [
+          7.946428044928673,
+          8.386905288404659
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7152343685888848,
+        "sd": 0.43532418324120353,
+        "normal_approx_ci95": [
+          0.4689265248974032,
+          0.9615422122803663
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07326706708141105,
+        "sd": 0.012643504131062718,
+        "normal_approx_ci95": [
+          -0.08042080298470887,
+          -0.06611333117811323
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5860947584791454,
+        "sd": 0.4711235767719744,
+        "normal_approx_ci95": [
+          0.3195315010856842,
+          0.8526580158726066
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.064560528351928,
+        "sd": 0.01293034984355232,
+        "normal_approx_ci95": [
+          -0.07187656249556115,
+          -0.05724449420829486
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5411215844531485,
+        "sd": 0.4251611972666594,
+        "normal_approx_ci95": [
+          0.3005639913960769,
+          0.7816791775102201
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.6221473734494026,
+        "sd": 1.8882309910831028,
+        "normal_approx_ci95": [
+          -1.6905146310235453,
+          0.4462198841247401
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          7.898307124343016,
+          8.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0000000000000002,
+        "sd": 6.778066346728654e-16,
+        "normal_approx_ci95": [
+          0.9999999999999999,
+          1.0000000000000007
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.26687874342526563,
+        "sd": 0.6611746349826817,
+        "normal_approx_ci95": [
+          -0.6409735098440974,
+          0.10721602299356614
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.8336352081076067,
+        "sd": 0.3868853876447045,
+        "normal_approx_ci95": [
+          0.6147341930594479,
+          1.0525362231557656
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.4891714855179543,
+        "sd": 4.141997043343033,
+        "normal_approx_ci95": [
+          -3.8327269313155536,
+          0.8543839602796452
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.45226701686664544,
+        "normal_approx_ci95": [
+          7.994105845745124,
+          8.505894154254875
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.7461743081244848,
+        "sd": 0.44999388767120924,
+        "normal_approx_ci95": [
+          0.49156629778743915,
+          1.0007823184615305
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.5918158427771196,
+        "sd": 2.7855275208421597,
+        "normal_approx_ci95": [
+          -3.167876405490585,
+          -0.01575528006365423
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.25,
+        "sd": 0.45226701686664544,
+        "normal_approx_ci95": [
+          7.994105845745124,
+          8.505894154254875
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.6844912404459637,
+        "sd": 0.42884920114125963,
+        "normal_approx_ci95": [
+          0.4418469627597147,
+          0.9271355181322126
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.07315544676778361,
+        "sd": 0.012568180150581148,
+        "normal_approx_ci95": [
+          -0.08026656411708212,
+          -0.0660443294184851
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.0,
+        "sd": 0.0,
+        "normal_approx_ci95": [
+          8.0,
+          8.0
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5813393497503595,
+        "sd": 0.46700591880186426,
+        "normal_approx_ci95": [
+          0.3171058766756228,
+          0.8455728228250963
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "dimension": null,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.14672462061840097,
+        "sd": 0.28316627441835657,
+        "normal_approx_ci95": [
+          -0.30694102288404534,
+          0.013491781647243406
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 8.083333333333334,
+        "sd": 0.28867513459481287,
+        "normal_approx_ci95": [
+          7.920000000000001,
+          8.246666666666668
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5476680096906485,
+        "sd": 0.4538016647192425,
+        "normal_approx_ci95": [
+          0.29090554667198065,
+          0.8044304727093164
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.089417397110071,
+        "sd": 1.8146424703686355,
+        "normal_approx_ci95": [
+          -2.1161480294853248,
+          -0.06268676473481705
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.632263920533602e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.40212878743145347,
+        "sd": 0.8723327019891475,
+        "normal_approx_ci95": [
+          -0.8956974773414744,
+          0.09143990247856748
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5875797270009394,
+        "sd": 0.5031199195425903,
+        "normal_approx_ci95": [
+          0.3029128344380136,
+          0.8722466195638652
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.54980609833651,
+        "sd": 4.141528139543031,
+        "normal_approx_ci95": [
+          -3.8930962368336575,
+          0.7934840401606371
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215214,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.49645433177956005,
+        "sd": 0.5181361571891836,
+        "normal_approx_ci95": [
+          0.2032912029461077,
+          0.7896174606130124
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -3.3313548539503777,
+        "sd": 7.330309516840369,
+        "normal_approx_ci95": [
+          -7.47886790328562,
+          0.816158195384864
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.5773502691896257,
+        "normal_approx_ci95": [
+          15.840000000000002,
+          16.493333333333336
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.41242447784603997,
+        "sd": 0.5092595791702347,
+        "normal_approx_ci95": [
+          0.12428374582713603,
+          0.700565209864944
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.4294040235504337,
+        "sd": 3.027814546528545,
+        "normal_approx_ci95": [
+          -3.1425513761750636,
+          0.28374332907419597
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.621581560508061,
+        "normal_approx_ci95": [
+          15.898307124343017,
+          16.601692875656983
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.32469847620478115,
+        "sd": 0.4783813456377882,
+        "normal_approx_ci95": [
+          0.05402874949909414,
+          0.5953682029104681
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -3.8539358639768704,
+        "sd": 10.916831257569305,
+        "normal_approx_ci95": [
+          -10.030714619927123,
+          2.322842891973382
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.834847109936722,
+        "normal_approx_ci95": [
+          15.694307447085603,
+          16.639025886247733
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.2527276328349077,
+        "sd": 0.4354187915013319,
+        "normal_approx_ci95": [
+          0.006366259481062481,
+          0.49908900618875285
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.089417397110071,
+        "sd": 1.8146424703686355,
+        "normal_approx_ci95": [
+          -2.1161480294853248,
+          -0.06268676473481705
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.9999999999999999,
+        "sd": 8.850187568228422e-16,
+        "normal_approx_ci95": [
+          0.9999999999999993,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.15523647762463139,
+        "sd": 0.27028762997982264,
+        "normal_approx_ci95": [
+          -0.30816610083355844,
+          -0.002306854415704357
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 15.916666666666666,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.62531835556149,
+          16.208014977771843
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5802454588025628,
+        "sd": 0.5115917755807551,
+        "normal_approx_ci95": [
+          0.2907851624427502,
+          0.8697057551623755
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.3290710306408464,
+        "sd": 3.3936891203132262,
+        "normal_approx_ci95": [
+          -3.2492314112564173,
+          0.5910893499747243
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215214,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4986109460372206,
+        "sd": 0.5203617019850081,
+        "normal_approx_ci95": [
+          0.2041885966945447,
+          0.7930332953798965
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -3.332871073633607,
+        "sd": 7.3343347179462155,
+        "normal_approx_ci95": [
+          -7.482661594892011,
+          0.8169194476247976
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.5773502691896257,
+        "normal_approx_ci95": [
+          15.840000000000002,
+          16.493333333333336
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.41267131805592944,
+        "sd": 0.5095608609298041,
+        "normal_approx_ci95": [
+          0.12436011983413592,
+          0.700982516277723
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.1280922288452677,
+        "sd": 2.505511426874883,
+        "normal_approx_ci95": [
+          -2.545718771673887,
+          0.2895343139833515
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.7177405625652735,
+        "normal_approx_ci95": [
+          15.760566713801401,
+          16.572766619531933
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4913838105854917,
+        "sd": 0.512768491575284,
+        "normal_approx_ci95": [
+          0.20125772447540202,
+          0.7815098966955814
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -5.904635267735213,
+        "sd": 19.80869063747207,
+        "normal_approx_ci95": [
+          -17.112457082136963,
+          5.303186546666535
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.7929614610987591,
+        "normal_approx_ci95": [
+          15.634673150571412,
+          16.531993516095252
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.15977313445463917,
+        "sd": 0.34967705994291276,
+        "normal_approx_ci95": [
+          -0.038075287339088854,
+          0.3576215562483672
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.089417397110071,
+        "sd": 1.8146424703686357,
+        "normal_approx_ci95": [
+          -2.116148029485325,
+          -0.06268676473481682
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.632263920533602e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.4731806319011191,
+        "sd": 4.484391599228152,
+        "normal_approx_ci95": [
+          -4.0104640349278675,
+          1.0641027711256297
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5821865459813836,
+        "sd": 0.513697496289137,
+        "normal_approx_ci95": [
+          0.291534825972105,
+          0.8728382659906623
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.31866425554160976,
+        "sd": 0.6690970755556379,
+        "normal_approx_ci95": [
+          -0.6972415646939278,
+          0.05991305361070837
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.6094448038853796,
+        "sd": 0.4872826178408595,
+        "normal_approx_ci95": [
+          0.33373870831517066,
+          0.8851508994555886
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7118076156902688,
+        "sd": 3.116287490851659,
+        "normal_approx_ci95": [
+          -3.475013248971428,
+          0.05139801759089058
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4944083141378452,
+        "sd": 0.5161275520190378,
+        "normal_approx_ci95": [
+          0.20238166066535862,
+          0.7864349676103317
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7672544565123112,
+        "sd": 3.890748598854839,
+        "normal_approx_ci95": [
+          -3.968652712392352,
+          0.4341437993677293
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.791985022228156,
+          16.374681644438507
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5115365516680176,
+        "sd": 0.5012448311283279,
+        "normal_approx_ci95": [
+          0.22793059024980594,
+          0.7951425130862293
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.7815861811335197,
+        "sd": 2.4503923615114673,
+        "normal_approx_ci95": [
+          -2.1680261768815914,
+          0.6048538146145518
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.2507651904412465,
+        "sd": 0.4127394500488852,
+        "normal_approx_ci95": [
+          0.01723586250216258,
+          0.48429451838033044
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.0894173971100707,
+        "sd": 1.8146424703686357,
+        "normal_approx_ci95": [
+          -2.1161480294853248,
+          -0.0626867647348166
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.632263920533602e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.4691557694344762,
+        "sd": 1.3498276141650343,
+        "normal_approx_ci95": [
+          -1.2328926391042936,
+          0.2945811002353412
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 15.916666666666666,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.62531835556149,
+          16.208014977771843
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5804153468948754,
+        "sd": 0.5117320795121153,
+        "normal_approx_ci95": [
+          0.2908756661127744,
+          0.8699550276769764
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7489704630467198,
+        "sd": 5.274142116030478,
+        "normal_approx_ci95": [
+          -4.733097286072568,
+          1.2351563599791284
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215215,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4959093856293277,
+        "sd": 0.5179657421298094,
+        "normal_approx_ci95": [
+          0.20284267819267093,
+          0.7889760930659844
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.6737648009183939,
+        "sd": 3.3978908942782917,
+        "normal_approx_ci95": [
+          -3.5963025589571727,
+          0.24877295712038516
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.791985022228156,
+          16.374681644438507
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4102783544470778,
+        "sd": 0.5061841653053936,
+        "normal_approx_ci95": [
+          0.12387770163045464,
+          0.6966790072637009
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.4306671499169241,
+        "sd": 1.2323547023276555,
+        "normal_approx_ci95": [
+          -1.1279374626603778,
+          0.2666031628265295
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.652085683756387,
+        "sd": 0.4812268893393634,
+        "normal_approx_ci95": [
+          0.3798059391370466,
+          0.9243654283757274
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "ANISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.4892427158151225,
+        "sd": 3.6468242835622786,
+        "normal_approx_ci95": [
+          -3.552627797981029,
+          0.5741423663507843
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215215,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.2577726002557621,
+        "sd": 0.39567057269078004,
+        "normal_approx_ci95": [
+          0.03390089883539554,
+          0.48164430167612865
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.0894173971100707,
+        "sd": 1.8146424703686357,
+        "normal_approx_ci95": [
+          -2.1161480294853248,
+          -0.0626867647348166
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.632263920533602e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.4691466446498071,
+        "sd": 1.3498320965978021,
+        "normal_approx_ci95": [
+          -1.2328860504947143,
+          0.2945927611951002
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 15.916666666666666,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.62531835556149,
+          16.208014977771843
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5801721434199943,
+        "sd": 0.5115300718777994,
+        "normal_approx_ci95": [
+          0.29074675921670295,
+          0.8695975276232857
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7492828355897814,
+        "sd": 5.274031576438922,
+        "normal_approx_ci95": [
+          -4.733347114953947,
+          1.2347814437743847
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215214,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.49663775509096014,
+        "sd": 0.5187377499458642,
+        "normal_approx_ci95": [
+          0.20313424311229594,
+          0.7901412670696244
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.7149124487937393,
+        "sd": 3.421856636984203,
+        "normal_approx_ci95": [
+          -3.6510101022750536,
+          0.2211852046875753
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.7177405625652734,
+        "normal_approx_ci95": [
+          15.760566713801401,
+          16.572766619531933
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4171194665124041,
+        "sd": 0.5055567976498125,
+        "normal_approx_ci95": [
+          0.13107378036291495,
+          0.7031651526618933
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.1892897295767757,
+        "sd": 2.7951117470984443,
+        "normal_approx_ci95": [
+          -2.7707730787871006,
+          0.39219361963354893
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.5149286505444371,
+        "normal_approx_ci95": [
+          15.791985022228156,
+          16.374681644438507
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5971869250180912,
+        "sd": 0.4780716665305965,
+        "normal_approx_ci95": [
+          0.32669241576198577,
+          0.8676814342741968
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.5410409768877187,
+        "sd": 4.5983694391198915,
+        "normal_approx_ci95": [
+          -4.142813413726752,
+          1.0607314599513147
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.14698103991264033,
+        "sd": 0.3258823281945532,
+        "normal_approx_ci95": [
+          -0.037404244996481595,
+          0.33136632482176226
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 0,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -1.089417397110071,
+        "sd": 1.8146424703686355,
+        "normal_approx_ci95": [
+          -2.1161480294853248,
+          -0.06268676473481705
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.25,
+        "sd": 0.8660254037844386,
+        "normal_approx_ci95": [
+          15.76,
+          16.74
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 1.0,
+        "sd": 8.632263920533602e-16,
+        "normal_approx_ci95": [
+          0.9999999999999996,
+          1.0000000000000004
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 25,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.3259166422089131,
+        "sd": 0.5023931794856594,
+        "normal_approx_ci95": [
+          -0.610172342875689,
+          -0.041660941542137175
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.5149286505444373,
+        "normal_approx_ci95": [
+          15.791985022228156,
+          16.374681644438507
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.4161331693079129,
+        "sd": 0.51350251931604,
+        "normal_approx_ci95": [
+          0.12559176790637955,
+          0.7066745707094462
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 50,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.3951356296868078,
+        "sd": 0.8975455184123047,
+        "normal_approx_ci95": [
+          -0.9029698134187883,
+          0.1126985540451727
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.4264014327112209,
+        "normal_approx_ci95": [
+          15.758740677680509,
+          16.241259322319493
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.41383549265174424,
+        "sd": 0.5110514522765192,
+        "normal_approx_ci95": [
+          0.12468091298097866,
+          0.7029900723225098
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 100,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -2.068657335431362,
+        "sd": 4.522881013261267,
+        "normal_approx_ci95": [
+          -4.627718174540021,
+          0.4904035036772969
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.083333333333332,
+        "sd": 0.6685579234215214,
+        "normal_approx_ci95": [
+          15.705061078218185,
+          16.461605588448478
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5736078303228289,
+        "sd": 0.5062392096376163,
+        "normal_approx_ci95": [
+          0.2871760332433802,
+          0.8600396274022777
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 200,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.8104765909289239,
+        "sd": 2.0641615221446257,
+        "normal_approx_ci95": [
+          -1.9783859171807698,
+          0.3574327353229222
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.166666666666668,
+        "sd": 0.8348471099367218,
+        "normal_approx_ci95": [
+          15.694307447085603,
+          16.639025886247733
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.5700184822180147,
+        "sd": 0.5026584327960353,
+        "normal_approx_ci95": [
+          0.28561270036249276,
+          0.8544242640735366
+        ]
+      }
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "dimension": null,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "method": "SGD_ISOTROPIC_TRACE_MATCHED",
+      "iteration": 500,
+      "minimum_eigenvalue": {
+        "n": 12,
+        "mean": -0.44024132502682173,
+        "sd": 1.2201297015804604,
+        "normal_approx_ci95": [
+          -1.1305946924474837,
+          0.25011204239384016
+        ]
+      },
+      "negative_eigenvalue_count": {
+        "n": 12,
+        "mean": 16.0,
+        "sd": 0.6030226891555273,
+        "normal_approx_ci95": [
+          15.658807794326833,
+          16.341192205673167
+        ]
+      },
+      "negative_curvature_prevalence": 1.0,
+      "initial_direction_alignment": {
+        "n": 12,
+        "mean": 0.20853422267826505,
+        "sd": 0.3690351115071927,
+        "normal_approx_ci95": [
+          -0.00026704787145420683,
+          0.4173354932279843
+        ]
+      }
+    }
+  ],
+  "paired_anisotropic_vs_isotropic": [
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.007118178973719521,
+      "ci95_low": -0.021419165200265315,
+      "ci95_high": 4.40155150485499e-05,
+      "p_unadjusted": 0.990234375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": 0.0,
+      "ci95_high": 0.25,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.006522095298216163,
+      "ci95_low": -0.00012041920978274224,
+      "ci95_high": 0.019685884840428512,
+      "p_unadjusted": 0.73193359375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 5.00339670141513e-05,
+      "ci95_low": -0.0001564634734597737,
+      "ci95_high": 0.00033325859468714524,
+      "p_unadjusted": 0.904296875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.058277959439528765,
+      "ci95_low": -0.0008976061541222763,
+      "ci95_high": 0.1755818220009094,
+      "p_unadjusted": 0.66943359375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.0004912160155943884,
+      "ci95_low": -0.0025923745567781524,
+      "ci95_high": 0.0012894943624730008,
+      "p_unadjusted": 0.7080078125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.33189509080072294,
+      "ci95_low": -0.9833222168767087,
+      "ci95_high": 1.9540286517855268e-05,
+      "p_unadjusted": 0.49365234375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.16666666666666666,
+      "ci95_low": 0.0,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 0.5,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -5.9563832464724215e-06,
+      "ci95_low": -3.161543061627705e-05,
+      "ci95_high": 1.0205478890334456e-05,
+      "p_unadjusted": 0.951171875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.20443566948010694,
+      "ci95_low": -0.6138298614499423,
+      "ci95_high": 0.0005074282404003377,
+      "p_unadjusted": 0.73828125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": 0.0,
+      "ci95_high": 0.25,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.09528373536594985,
+      "ci95_low": -0.285945427184092,
+      "ci95_high": 0.00044865309324862413,
+      "p_unadjusted": 0.361328125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.16666666666666666,
+      "ci95_low": 0.0,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 0.5,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.05663589422629128,
+      "ci95_low": -0.17007027621913073,
+      "ci95_high": 0.000283167526790326,
+      "p_unadjusted": 0.556640625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 4,
+      "parameter_dimension": 29,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": 0.0,
+      "ci95_high": 0.25,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.011657922654242084,
+      "ci95_low": -5.952354805731194e-05,
+      "ci95_high": 0.03475181211001648,
+      "p_unadjusted": 0.39453125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.16666666666666666,
+      "ci95_high": 0.3333333333333333,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.9934838549409489,
+      "ci95_low": -0.7758442569808046,
+      "ci95_high": 3.065753577094791,
+      "p_unadjusted": 0.3037109375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.25,
+      "ci95_low": -0.75,
+      "ci95_high": 0.16666666666666666,
+      "p_unadjusted": 0.53125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -1.0202808516796504,
+      "ci95_low": -3.046968635383084,
+      "ci95_high": 0.1882982064639299,
+      "p_unadjusted": 0.45703125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": -0.3333333333333333,
+      "ci95_high": 0.3333333333333333,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.051056076537979396,
+      "ci95_low": -0.00031515361816067817,
+      "ci95_high": 0.15180003792632857,
+      "p_unadjusted": 0.2412109375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -3.2934410138162513,
+      "ci95_low": -7.967354345173695,
+      "ci95_high": 0.0011087586400646975,
+      "p_unadjusted": 0.2666015625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.25,
+      "ci95_low": 0.0,
+      "ci95_high": 0.6666666666666666,
+      "p_unadjusted": 0.5,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0700126113717554,
+      "ci95_low": -0.36183326108953234,
+      "ci95_high": 0.5720129711830343,
+      "p_unadjusted": 0.78125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.16666666666666666,
+      "ci95_high": 0.3333333333333333,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.9716270177488284,
+      "ci95_low": -0.672833463190732,
+      "ci95_high": 3.6586074805475213,
+      "p_unadjusted": 0.8671875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.9015030222484358,
+      "ci95_low": -1.251954407674932,
+      "ci95_high": 2.9354829302080887,
+      "p_unadjusted": 0.607421875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.4166666666666667,
+      "ci95_high": 0.25,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0004594979720233816,
+      "ci95_low": -0.00024255853077024398,
+      "ci95_high": 0.0013580170800217154,
+      "p_unadjusted": 0.35009765625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08272202704574354,
+      "ci95_low": -0.0010659802519695316,
+      "ci95_high": 0.24810235461487729,
+      "p_unadjusted": 0.4912109375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 8,
+      "parameter_dimension": 57,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 1.0710518444696657,
+      "ci95_low": -0.5314297463313872,
+      "ci95_high": 3.821238171797004,
+      "p_unadjusted": 0.7607421875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": -0.25,
+      "ci95_high": 0.25,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -1.231141842794901,
+      "ci95_low": -3.8219295039719006,
+      "ci95_high": 0.4319416378494677,
+      "p_unadjusted": 0.49267578125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -1.61954723826011,
+      "ci95_low": -6.668338562144456,
+      "ci95_high": 2.2220972140303497,
+      "p_unadjusted": 0.65185546875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.08333333333333333,
+      "ci95_low": -0.5833333333333334,
+      "ci95_high": 0.3333333333333333,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.3378504329618776,
+      "ci95_low": -2.3290370800352855,
+      "ci95_high": 3.1172639236740998,
+      "p_unadjusted": 0.7568359375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.16666666666666666,
+      "ci95_low": -0.16666666666666666,
+      "ci95_high": 0.5,
+      "p_unadjusted": 0.625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -3.0723496828433507,
+      "ci95_low": -9.929645748453524,
+      "ci95_high": 1.4143553783916931,
+      "p_unadjusted": 0.5185546875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 4,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.16666666666666666,
+      "ci95_low": -0.16666666666666666,
+      "ci95_high": 0.5,
+      "p_unadjusted": 0.625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 0,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.14323912722556306,
+      "ci95_low": -1.090120560395519,
+      "ci95_high": 0.5030973441765404,
+      "p_unadjusted": 0.9482421875,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 25,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.16666666666666666,
+      "ci95_low": -0.5,
+      "ci95_high": 0.16666666666666666,
+      "p_unadjusted": 0.625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -1.3538348333599124,
+      "ci95_low": -4.528511446233923,
+      "ci95_high": 0.40736960107976017,
+      "p_unadjusted": 0.89111328125,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 50,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.5,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.3948925345129683,
+      "ci95_low": -2.7973845285404217,
+      "ci95_high": 3.89253507789245,
+      "p_unadjusted": 0.88037109375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 100,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.0,
+      "ci95_low": -0.4166666666666667,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.3798094410119998,
+      "ci95_low": -0.9187955859275309,
+      "ci95_high": 1.9137378521990143,
+      "p_unadjusted": 0.55224609375,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 200,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -0.16666666666666666,
+      "ci95_low": -0.5833333333333334,
+      "ci95_high": 0.16666666666666666,
+      "p_unadjusted": 0.75,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "minimum_eigenvalue",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": -1.0490013907883007,
+      "ci95_low": -3.512587675030368,
+      "ci95_high": 0.7338516842077464,
+      "p_unadjusted": 0.515625,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    },
+    {
+      "study": "small_relu",
+      "hidden_width": 16,
+      "parameter_dimension": 113,
+      "batch_size": 16,
+      "iteration": 500,
+      "outcome": "negative_eigenvalue_count",
+      "comparison": "ANISOTROPIC_TRACE_MATCHED - SGD_ISOTROPIC_TRACE_MATCHED",
+      "pair_count": 12,
+      "mean_difference": 0.08333333333333333,
+      "ci95_low": -0.25,
+      "ci95_high": 0.4166666666666667,
+      "p_unadjusted": 1.0,
+      "p_holm": 1.0,
+      "significant_holm_0_05": false
+    }
+  ],
+  "interpretation_note": "Hessian estimates use the same deterministic train-only component sample at each checkpoint. For ReLU, alignment is measured against the initialization negative-curvature direction; for phase retrieval, it is measured against the minimum-curvature eigenvector at iteration zero. Confidence intervals are normal-approximation intervals for descriptive summaries; ReLU anisotropic-vs-isotropic contrasts use bootstrap intervals, exact sign-flip tests, and Holm correction.",
+  "observations_file": "trajectory_curvature_observations.json"
+}

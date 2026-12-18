@@ -1,0 +1,128 @@
+[
+  {
+    "dimension": 8,
+    "seed": 101,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.256279,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.256279)"
+  },
+  {
+    "dimension": 8,
+    "seed": 107,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.410362,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.410362)"
+  },
+  {
+    "dimension": 8,
+    "seed": 113,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.221602,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.221602)"
+  },
+  {
+    "dimension": 8,
+    "seed": 127,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.249,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.249)"
+  },
+  {
+    "dimension": 8,
+    "seed": 131,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.234844,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.234844)"
+  },
+  {
+    "dimension": 8,
+    "seed": 149,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.341943,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.341943)"
+  },
+  {
+    "dimension": 16,
+    "seed": 101,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.110507,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.110507)"
+  },
+  {
+    "dimension": 16,
+    "seed": 107,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.137549,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.137549)"
+  },
+  {
+    "dimension": 16,
+    "seed": 113,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.103422,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.103422)"
+  },
+  {
+    "dimension": 16,
+    "seed": 127,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.128601,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.128601)"
+  },
+  {
+    "dimension": 16,
+    "seed": 131,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.058485,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.058485)"
+  },
+  {
+    "dimension": 16,
+    "seed": 149,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 0.104155,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 0.104155)"
+  },
+  {
+    "dimension": 32,
+    "seed": 101,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": -5.35537e-14,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue -5.35537e-14)"
+  },
+  {
+    "dimension": 32,
+    "seed": 107,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": -1.58257e-14,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue -1.58257e-14)"
+  },
+  {
+    "dimension": 32,
+    "seed": 113,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": -4.63358e-14,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue -4.63358e-14)"
+  },
+  {
+    "dimension": 32,
+    "seed": 127,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 2.60956e-14,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 2.60956e-14)"
+  },
+  {
+    "dimension": 32,
+    "seed": 131,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": 5.98579e-15,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue 5.98579e-15)"
+  },
+  {
+    "dimension": 32,
+    "seed": 149,
+    "status": "no_negative_curvature",
+    "minimum_eigenvalue": -4.26838e-14,
+    "reason": "no negative-curvature direction found in the train-only Hessian (minimum eigenvalue -4.26838e-14)"
+  }
+]

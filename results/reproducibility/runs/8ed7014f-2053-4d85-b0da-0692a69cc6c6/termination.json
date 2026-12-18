@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment_id": "8ed7014f-2053-4d85-b0da-0692a69cc6c6",
+  "termination_reason": "step_limit",
+  "attempted_iteration": 500,
+  "component_cost": {
+    "train": 500,
+    "calibration": 0,
+    "diagnostics": 0,
+    "total": 500
+  },
+  "productive_exit": {
+    "event_observed": true,
+    "first_detection_iteration": 100,
+    "post_escape": {
+      "100": {
+        "iteration": 200,
+        "train_loss": -4.872882876346509,
+        "test_loss": -4.872882876346509,
+        "recovery_error": 3.6421093984989,
+        "generalization_gap": 0.0,
+        "sustained_training_improvement": true
+      }
+    }
+  },
+  "last_valid_iteration": 500
+}

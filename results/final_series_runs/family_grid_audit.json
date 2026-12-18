@@ -1,0 +1,32 @@
+{
+  "manifest_runs": 2340,
+  "run_config_records": 2340,
+  "unique_config_hashes": 2340,
+  "manifest_config_hashes_match": true,
+  "terminated_runs": 2340,
+  "termination_reasons": {
+    "step_limit": 2268,
+    "component_budget": 72
+  },
+  "method_termination_reasons": {
+    "FULL_BATCH_TRACE_MATCHED|component_budget": 72,
+    "FULL_BATCH_TRACE_MATCHED|step_limit": 108,
+    "SGD|step_limit": 180,
+    "SGD_ISOTROPIC_TRACE_MATCHED|step_limit": 180,
+    "SGD_RELATIVE_ISOTROPIC|step_limit": 720,
+    "SGLD|step_limit": 540,
+    "SGLD_EARLY_SCHEDULE|step_limit": 540
+  },
+  "total_component_evals": 6151140,
+  "component_cost_arithmetic_errors": 0,
+  "component_budget_violations": 0,
+  "test_selection_policy_violations": 0,
+  "missing_termination_records": 0,
+  "component_budget_last_valid_iteration_errors": 0,
+  "runtime_provenance": {
+    "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+    "git_worktree_dirty": true,
+    "source_fingerprint": "47fe1df9278ff175c3fca42c6abc822d1d8be7beec558cd0bee1c79336f87777"
+  },
+  "audit_passed": true
+}

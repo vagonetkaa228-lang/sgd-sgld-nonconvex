@@ -1,0 +1,1113 @@
+{
+  "analysis": "finite-difference train Hessian sensitivity for the isolated phase-retrieval observation",
+  "source_config_hash": "9383bdbe5ed4731e7cb895f2d247cf98161e947642b4dc26a570d109dd90b6a5",
+  "benchmark": "robust_phase_retrieval",
+  "method": "SGD_RELATIVE_ISOTROPIC",
+  "seed": 107,
+  "batch_size": 16,
+  "parameter_dimension": 16,
+  "iterations": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "epsilon_values": [
+    0.001,
+    0.0005,
+    0.0002,
+    0.0001,
+    5e-05,
+    1e-05
+  ],
+  "sample_sets": [
+    104836,
+    1104839,
+    2104869
+  ],
+  "component_gradient_evaluations": 58752,
+  "observations": [
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -11.067751621817973,
+      "second_minimum_eigenvalue": -5.890691199663786,
+      "negative_eigenvalue_count": 2,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": -14.050633741375833,
+      "second_minimum_eigenvalue": 0.15627270895737708,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.1375486424868055,
+      "second_minimum_eigenvalue": 0.149191072529186,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.13754864248686977,
+      "second_minimum_eigenvalue": 0.14919107252913658,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.13754864248667775,
+      "second_minimum_eigenvalue": 0.1491910725292545,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.13754864248702042,
+      "second_minimum_eigenvalue": 0.14919107253049435,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.09232413558311622,
+      "second_minimum_eigenvalue": 0.14463136201377164,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558310526,
+      "second_minimum_eigenvalue": 0.1446313620137519,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558311887,
+      "second_minimum_eigenvalue": 0.14463136201375817,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558311292,
+      "second_minimum_eigenvalue": 0.144631362013765,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.0923241355830628,
+      "second_minimum_eigenvalue": 0.14463136201389462,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558380291,
+      "second_minimum_eigenvalue": 0.144631362012294,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -7.867092604631548,
+      "second_minimum_eigenvalue": 0.0853030379496994,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.05076148045153014,
+      "second_minimum_eigenvalue": 0.10166502428055608,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045153904,
+      "second_minimum_eigenvalue": 0.10166502428051981,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.05076148045156915,
+      "second_minimum_eigenvalue": 0.10166502428058523,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.050761480451438766,
+      "second_minimum_eigenvalue": 0.10166502428055023,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 0,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.05076148045135502,
+      "second_minimum_eigenvalue": 0.10166502428022436,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -9.811001762954167,
+      "second_minimum_eigenvalue": -4.285484858355175,
+      "negative_eigenvalue_count": 2,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": -19.871991821206635,
+      "second_minimum_eigenvalue": 0.14811167212972381,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": -50.900347912040715,
+      "second_minimum_eigenvalue": 0.1479981637210436,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": -102.6206631500834,
+      "second_minimum_eigenvalue": 0.1479607733168472,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": -206.06371458414927,
+      "second_minimum_eigenvalue": 0.1479421610787547,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": -1033.6139632286001,
+      "second_minimum_eigenvalue": 0.1479273109841133,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.09232413558311903,
+      "second_minimum_eigenvalue": 0.14463136201376925,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558310593,
+      "second_minimum_eigenvalue": 0.144631362013769,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558306933,
+      "second_minimum_eigenvalue": 0.1446313620137659,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558306896,
+      "second_minimum_eigenvalue": 0.1446313620138356,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.09232413558308336,
+      "second_minimum_eigenvalue": 0.14463136201393495,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558269613,
+      "second_minimum_eigenvalue": 0.1446313620133641,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -4.725986685679267,
+      "second_minimum_eigenvalue": 0.06154623973491733,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.050761480451517314,
+      "second_minimum_eigenvalue": 0.10166502428056018,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045150217,
+      "second_minimum_eigenvalue": 0.10166502428054874,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.05076148045146284,
+      "second_minimum_eigenvalue": 0.1016650242805351,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.05076148045139847,
+      "second_minimum_eigenvalue": 0.1016650242804184,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 25,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.050761480451173395,
+      "second_minimum_eigenvalue": 0.10166502428066451,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -7.767355200762051,
+      "second_minimum_eigenvalue": -4.334714242332795,
+      "negative_eigenvalue_count": 2,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": -13.816876766866283,
+      "second_minimum_eigenvalue": 0.14859831428624692,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": -15.010385178357811,
+      "second_minimum_eigenvalue": 0.14958416149461962,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.1375486424868437,
+      "second_minimum_eigenvalue": 0.14919107252922545,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.13754864248677862,
+      "second_minimum_eigenvalue": 0.14919107252931768,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.13754864248699822,
+      "second_minimum_eigenvalue": 0.14919107253016378,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.09232413558311592,
+      "second_minimum_eigenvalue": 0.14463136201377366,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558312244,
+      "second_minimum_eigenvalue": 0.1446313620137614,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558309613,
+      "second_minimum_eigenvalue": 0.14463136201380192,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558309695,
+      "second_minimum_eigenvalue": 0.14463136201369883,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.09232413558329898,
+      "second_minimum_eigenvalue": 0.14463136201366553,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558323432,
+      "second_minimum_eigenvalue": 0.14463136201423732,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -4.725986685679279,
+      "second_minimum_eigenvalue": 0.061546239734921425,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.05076148045152104,
+      "second_minimum_eigenvalue": 0.10166502428056672,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045153567,
+      "second_minimum_eigenvalue": 0.10166502428056017,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.05076148045147377,
+      "second_minimum_eigenvalue": 0.1016650242805627,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.05076148045143945,
+      "second_minimum_eigenvalue": 0.10166502428042509,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 50,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.05076148045122499,
+      "second_minimum_eigenvalue": 0.1016650242800867,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": -4.052779683659423,
+      "second_minimum_eigenvalue": 0.14787152595842062,
+      "negative_eigenvalue_count": 1,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.13754864248678103,
+      "second_minimum_eigenvalue": 0.149191072529163,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.13754864248675763,
+      "second_minimum_eigenvalue": 0.14919107252915484,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.1375486424867127,
+      "second_minimum_eigenvalue": 0.14919107252910538,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.1375486424866893,
+      "second_minimum_eigenvalue": 0.14919107252913605,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.13754864248689525,
+      "second_minimum_eigenvalue": 0.14919107252941782,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.09232413558312445,
+      "second_minimum_eigenvalue": 0.1446313620137638,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558312455,
+      "second_minimum_eigenvalue": 0.14463136201377455,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558313253,
+      "second_minimum_eigenvalue": 0.14463136201375507,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558318155,
+      "second_minimum_eigenvalue": 0.14463136201370674,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.0923241355831726,
+      "second_minimum_eigenvalue": 0.14463136201361454,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558314573,
+      "second_minimum_eigenvalue": 0.14463136201335697,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.050761480451518175,
+      "second_minimum_eigenvalue": 0.10166502428056559,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.05076148045151627,
+      "second_minimum_eigenvalue": 0.10166502428056913,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045148342,
+      "second_minimum_eigenvalue": 0.10166502428058921,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.050761480451426685,
+      "second_minimum_eigenvalue": 0.10166502428057476,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.050761480451418976,
+      "second_minimum_eigenvalue": 0.10166502428057247,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 100,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.05076148045092433,
+      "second_minimum_eigenvalue": 0.10166502428027198,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.13754864248678733,
+      "second_minimum_eigenvalue": 0.14919107252916575,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.13754864248679002,
+      "second_minimum_eigenvalue": 0.1491910725291721,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.13754864248682688,
+      "second_minimum_eigenvalue": 0.1491910725291804,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.13754864248682744,
+      "second_minimum_eigenvalue": 0.14919107252916178,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.13754864248683651,
+      "second_minimum_eigenvalue": 0.1491910725293621,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.13754864248757068,
+      "second_minimum_eigenvalue": 0.1491910725303479,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.0923241355831224,
+      "second_minimum_eigenvalue": 0.1446313620137735,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558312334,
+      "second_minimum_eigenvalue": 0.14463136201377552,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558311599,
+      "second_minimum_eigenvalue": 0.14463136201374704,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558310236,
+      "second_minimum_eigenvalue": 0.14463136201374782,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.09232413558308779,
+      "second_minimum_eigenvalue": 0.14463136201369575,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558320562,
+      "second_minimum_eigenvalue": 0.14463136201388452,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.050761480451519875,
+      "second_minimum_eigenvalue": 0.10166502428055654,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.050761480451506774,
+      "second_minimum_eigenvalue": 0.1016650242805545,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045149448,
+      "second_minimum_eigenvalue": 0.10166502428054981,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.0507614804514909,
+      "second_minimum_eigenvalue": 0.10166502428057744,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.05076148045133122,
+      "second_minimum_eigenvalue": 0.10166502428045787,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 200,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.05076148045124511,
+      "second_minimum_eigenvalue": 0.1016650242801131,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.13754864248677623,
+      "second_minimum_eigenvalue": 0.14919107252914118,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.1375486424867835,
+      "second_minimum_eigenvalue": 0.14919107252914873,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.1375486424868086,
+      "second_minimum_eigenvalue": 0.14919107252909752,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.1375486424867816,
+      "second_minimum_eigenvalue": 0.1491910725289947,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.1375486424866202,
+      "second_minimum_eigenvalue": 0.14919107252897473,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 0,
+      "sample_seed": 104836,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.1375486424866306,
+      "second_minimum_eigenvalue": 0.1491910725285847,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.09232413558311539,
+      "second_minimum_eigenvalue": 0.1446313620137713,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.09232413558310971,
+      "second_minimum_eigenvalue": 0.14463136201377932,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.09232413558310419,
+      "second_minimum_eigenvalue": 0.14463136201373653,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.09232413558304446,
+      "second_minimum_eigenvalue": 0.14463136201373555,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.09232413558290316,
+      "second_minimum_eigenvalue": 0.14463136201363533,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 1,
+      "sample_seed": 1104839,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.09232413558213975,
+      "second_minimum_eigenvalue": 0.14463136201382062,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.001,
+      "minimum_eigenvalue": 0.050761480451517904,
+      "second_minimum_eigenvalue": 0.10166502428056659,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0005,
+      "minimum_eigenvalue": 0.0507614804515222,
+      "second_minimum_eigenvalue": 0.10166502428055849,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0002,
+      "minimum_eigenvalue": 0.05076148045148149,
+      "second_minimum_eigenvalue": 0.10166502428055611,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 0.0001,
+      "minimum_eigenvalue": 0.050761480451491925,
+      "second_minimum_eigenvalue": 0.10166502428060722,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 5e-05,
+      "minimum_eigenvalue": 0.05076148045129074,
+      "second_minimum_eigenvalue": 0.10166502428066371,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    },
+    {
+      "iteration": 500,
+      "sample_set": 2,
+      "sample_seed": 2104869,
+      "epsilon": 1e-05,
+      "minimum_eigenvalue": 0.05076148045091405,
+      "second_minimum_eigenvalue": 0.10166502428092418,
+      "negative_eigenvalue_count": 0,
+      "train_sample_count": 32
+    }
+  ]
+}

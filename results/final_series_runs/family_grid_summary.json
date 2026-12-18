@@ -1,0 +1,197 @@
+{
+  "audit": {
+    "manifest_runs": 2340,
+    "run_config_records": 2340,
+    "unique_config_hashes": 2340,
+    "manifest_config_hashes_match": true,
+    "terminated_runs": 2340,
+    "termination_reasons": {
+      "step_limit": 2268,
+      "component_budget": 72
+    },
+    "method_termination_reasons": {
+      "FULL_BATCH_TRACE_MATCHED|component_budget": 72,
+      "FULL_BATCH_TRACE_MATCHED|step_limit": 108,
+      "SGD|step_limit": 180,
+      "SGD_ISOTROPIC_TRACE_MATCHED|step_limit": 180,
+      "SGD_RELATIVE_ISOTROPIC|step_limit": 720,
+      "SGLD|step_limit": 540,
+      "SGLD_EARLY_SCHEDULE|step_limit": 540
+    },
+    "total_component_evals": 6151140,
+    "component_cost_arithmetic_errors": 0,
+    "component_budget_violations": 0,
+    "test_selection_policy_violations": 0,
+    "missing_termination_records": 0,
+    "component_budget_last_valid_iteration_errors": 0,
+    "runtime_provenance": {
+      "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+      "git_worktree_dirty": true,
+      "source_fingerprint": "47fe1df9278ff175c3fca42c6abc822d1d8be7beec558cd0bee1c79336f87777"
+    },
+    "audit_passed": true
+  },
+  "method_counts": {
+    "SGLD": 540,
+    "SGLD_EARLY_SCHEDULE": 540,
+    "SGD": 180,
+    "SGD_RELATIVE_ISOTROPIC": 720,
+    "SGD_ISOTROPIC_TRACE_MATCHED": 180,
+    "FULL_BATCH_TRACE_MATCHED": 180
+  },
+  "planned_grid_note": "SGD_ISOTROPIC_TRACE_MATCHED is the trace-matched isotropic control selected by the user; H2/H4 anisotropic claims are not tested. Its expected added-noise covariance matches the relative-isotropic rho=1 condition at the calibration point.",
+  "h3_equal_energy_schedule_vs_fixed_temperature": {
+    "nonsmooth_2d_saddle_c0": {
+      "paired_conditions": 18,
+      "paired_seed_counts": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_condition_paired_differences": 0.00464569014486069,
+        "ci_below_zero": 3,
+        "ci_above_zero": 3,
+        "ci_includes_zero": 12
+      },
+      "validation_loss": {
+        "mean_of_condition_paired_differences": 0.00464569014486069,
+        "ci_below_zero": 3,
+        "ci_above_zero": 3,
+        "ci_includes_zero": 12
+      },
+      "recovery_error": {
+        "mean_of_condition_paired_differences": 0.01675186217796722,
+        "ci_below_zero": 4,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 14
+      },
+      "generalization_gap": {
+        "mean_of_condition_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 18
+      }
+    },
+    "nonsmooth_2d_saddle_c25": {
+      "paired_conditions": 18,
+      "paired_seed_counts": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_condition_paired_differences": 0.004941025827427326,
+        "ci_below_zero": 4,
+        "ci_above_zero": 3,
+        "ci_includes_zero": 11
+      },
+      "validation_loss": {
+        "mean_of_condition_paired_differences": 0.004941025827427326,
+        "ci_below_zero": 4,
+        "ci_above_zero": 3,
+        "ci_includes_zero": 11
+      },
+      "recovery_error": {
+        "mean_of_condition_paired_differences": 0.016090902586818997,
+        "ci_below_zero": 4,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 14
+      },
+      "generalization_gap": {
+        "mean_of_condition_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 18
+      }
+    },
+    "robust_phase_retrieval": {
+      "paired_conditions": 18,
+      "paired_seed_counts": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_condition_paired_differences": -0.0023472663037439846,
+        "ci_below_zero": 18,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 0
+      },
+      "validation_loss": {
+        "mean_of_condition_paired_differences": -0.002207751407554143,
+        "ci_below_zero": 17,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 1
+      },
+      "recovery_error": {
+        "mean_of_condition_paired_differences": -0.0333829522579076,
+        "ci_below_zero": 18,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 0
+      },
+      "generalization_gap": {
+        "mean_of_condition_paired_differences": -0.00025785402811847273,
+        "ci_below_zero": 1,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 17
+      }
+    },
+    "small_relu": {
+      "paired_conditions": 18,
+      "paired_seed_counts": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_condition_paired_differences": -0.001628174820411999,
+        "ci_below_zero": 2,
+        "ci_above_zero": 8,
+        "ci_includes_zero": 8
+      },
+      "validation_loss": {
+        "mean_of_condition_paired_differences": -0.002767321566401166,
+        "ci_below_zero": 6,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 12
+      },
+      "recovery_error": {
+        "mean_of_condition_paired_differences": -0.011668095723816505,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 18
+      },
+      "generalization_gap": {
+        "mean_of_condition_paired_differences": 0.00020661194718923247,
+        "ci_below_zero": 0,
+        "ci_above_zero": 6,
+        "ci_includes_zero": 12
+      }
+    },
+    "smooth_2d_saddle": {
+      "paired_conditions": 18,
+      "paired_seed_counts": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_condition_paired_differences": -0.12489329832352504,
+        "ci_below_zero": 8,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 10
+      },
+      "validation_loss": {
+        "mean_of_condition_paired_differences": -0.12489329832352504,
+        "ci_below_zero": 8,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 10
+      },
+      "recovery_error": {
+        "mean_of_condition_paired_differences": 0.0861265655482518,
+        "ci_below_zero": 0,
+        "ci_above_zero": 2,
+        "ci_includes_zero": 16
+      },
+      "generalization_gap": {
+        "mean_of_condition_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 18
+      }
+    }
+  },
+  "condition_report_rows": 2658,
+  "interpretation": "H3 paired intervals are exploratory across six seeds and are not corrected for multiple comparisons."
+}

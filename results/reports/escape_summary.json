@@ -1,0 +1,186 @@
+[
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 53,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 53,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 11,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 23,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 11,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 37,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 53,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 23,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 37,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 23,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 37,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 37,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 11,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {}
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 11,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 53,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 23,
+    "termination_reason": "step_limit",
+    "escape_observed": false,
+    "escape_iteration": null,
+    "component_cost": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    }
+  }
+]

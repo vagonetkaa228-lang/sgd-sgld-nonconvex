@@ -1,0 +1,26 @@
+[
+  {
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "total_runs": 8,
+    "escape_observed": 0,
+    "step_limit": 8,
+    "component_budget": 0,
+    "nonfinite_state": 0,
+    "nonfinite_objective": 0,
+    "diverged": 0,
+    "technical_failure": 0
+  },
+  {
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "total_runs": 8,
+    "escape_observed": 0,
+    "step_limit": 8,
+    "component_budget": 0,
+    "nonfinite_state": 0,
+    "nonfinite_objective": 0,
+    "diverged": 0,
+    "technical_failure": 0
+  }
+]

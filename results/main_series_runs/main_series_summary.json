@@ -1,0 +1,472 @@
+{
+  "audit_passed": true,
+  "execution": {
+    "manifest_runs": 2430,
+    "run_config_records": 2430,
+    "unique_config_hashes": 2430,
+    "manifest_config_hashes_match": true,
+    "terminated_runs": 2430,
+    "termination_reasons": {
+      "step_limit": 2322,
+      "component_budget": 108
+    },
+    "method_termination_reasons": {
+      "FULL_BATCH_TRACE_MATCHED|component_budget": 108,
+      "FULL_BATCH_TRACE_MATCHED|step_limit": 162,
+      "SGD|step_limit": 270,
+      "SGD_RELATIVE_ISOTROPIC|step_limit": 1080,
+      "SGLD|step_limit": 810
+    },
+    "total_component_evals": 6815484,
+    "component_cost_arithmetic_errors": 0,
+    "component_budget_violations": 0,
+    "test_selection_policy_violations": 0,
+    "missing_termination_records": 0,
+    "component_budget_last_valid_iteration_errors": 0,
+    "separate_final_grid_planned_runs": 2340,
+    "provenance": {
+      "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+      "git_worktree_dirty": true,
+      "source_fingerprint": "d09fe52a1d1f73bd6b8dc9d93cb4c02ac10aeb58ae5d997f98057348ad74c645",
+      "python_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "1.26.4",
+        "pandas": "2.2.2",
+        "matplotlib": "3.8.4",
+        "pytest": "8.2.0",
+        "PyYAML": "6.0.1"
+      }
+    }
+  },
+  "validation_calibration": {
+    "per_batch_strata": 90,
+    "source_batch_transfer_choices": 30,
+    "selection_metric": "mean validation_loss at iteration 500; test excluded",
+    "transfer_rule": "select at the smallest batch size per study/learning-rate/method, then reuse across batch sizes",
+    "selected_values_by_study_method": {
+      "nonsmooth_2d_saddle_c0|SGD_RELATIVE_ISOTROPIC": {
+        "0.25": 2,
+        "2.0": 1
+      },
+      "nonsmooth_2d_saddle_c0|SGLD": {
+        "0.0001": 3
+      },
+      "nonsmooth_2d_saddle_c25|SGD_RELATIVE_ISOTROPIC": {
+        "2.0": 1,
+        "1.0": 1,
+        "0.5": 1
+      },
+      "nonsmooth_2d_saddle_c25|SGLD": {
+        "0.0001": 3
+      },
+      "robust_phase_retrieval|SGD_RELATIVE_ISOTROPIC": {
+        "0.25": 3
+      },
+      "robust_phase_retrieval|SGLD": {
+        "0.0001": 3
+      },
+      "small_relu|SGD_RELATIVE_ISOTROPIC": {
+        "0.25": 3
+      },
+      "small_relu|SGLD": {
+        "0.0001": 1,
+        "0.01": 1,
+        "0.001": 1
+      },
+      "smooth_2d_saddle|SGD_RELATIVE_ISOTROPIC": {
+        "2.0": 2,
+        "0.25": 1
+      },
+      "smooth_2d_saddle|SGLD": {
+        "0.01": 2,
+        "0.0001": 1
+      }
+    }
+  },
+  "paired_test_comparisons_vs_sgd_by_study": {
+    "nonsmooth_2d_saddle_c0|SGD_RELATIVE_ISOTROPIC": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 0.00024692713048396047,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.0007174347668880646,
+          "ci_below_zero": 0,
+          "ci_above_zero": 1,
+          "ci_includes_zero": 8
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "nonsmooth_2d_saddle_c0|SGLD": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 0.0030758044755632152,
+          "ci_below_zero": 0,
+          "ci_above_zero": 4,
+          "ci_includes_zero": 5
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.00539174610950738,
+          "ci_below_zero": 0,
+          "ci_above_zero": 4,
+          "ci_includes_zero": 5
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "nonsmooth_2d_saddle_c25|SGD_RELATIVE_ISOTROPIC": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": -0.0003454420203252197,
+          "ci_below_zero": 0,
+          "ci_above_zero": 1,
+          "ci_includes_zero": 8
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": -0.00022166574284982287,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "nonsmooth_2d_saddle_c25|SGLD": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 0.001652042506739186,
+          "ci_below_zero": 0,
+          "ci_above_zero": 2,
+          "ci_includes_zero": 7
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.0035683749810232254,
+          "ci_below_zero": 0,
+          "ci_above_zero": 4,
+          "ci_includes_zero": 5
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "robust_phase_retrieval|SGD_RELATIVE_ISOTROPIC": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 6.190254775601422e-07,
+          "ci_below_zero": 3,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 6
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.00044490291001316227,
+          "ci_below_zero": 0,
+          "ci_above_zero": 8,
+          "ci_includes_zero": 1
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": -1.0451350582512762e-06,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "robust_phase_retrieval|SGLD": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 0.0005641355328430626,
+          "ci_below_zero": 0,
+          "ci_above_zero": 9,
+          "ci_includes_zero": 0
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.029653776516165194,
+          "ci_below_zero": 0,
+          "ci_above_zero": 9,
+          "ci_includes_zero": 0
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": -1.1485206921720658e-07,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "small_relu|SGD_RELATIVE_ISOTROPIC": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": 2.2050428922575494e-05,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.00015277710188164206,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": -3.67813855488363e-06,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "small_relu|SGLD": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": -0.0010561338070394191,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": -0.005244076073310973,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": -0.0006690590139698277,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "smooth_2d_saddle|SGD_RELATIVE_ISOTROPIC": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": -0.0556400199687604,
+          "ci_below_zero": 4,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 5
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 0.09496363383817835,
+          "ci_below_zero": 1,
+          "ci_above_zero": 2,
+          "ci_includes_zero": 6
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    },
+    "smooth_2d_saddle|SGLD": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "metrics": {
+        "test_loss": {
+          "mean_of_stratum_paired_differences": -2.6019599784973,
+          "ci_below_zero": 7,
+          "ci_above_zero": 2,
+          "ci_includes_zero": 0
+        },
+        "recovery_error": {
+          "mean_of_stratum_paired_differences": 1.9693342335859896,
+          "ci_below_zero": 0,
+          "ci_above_zero": 7,
+          "ci_includes_zero": 2
+        },
+        "generalization_gap": {
+          "mean_of_stratum_paired_differences": 0.0,
+          "ci_below_zero": 0,
+          "ci_above_zero": 0,
+          "ci_includes_zero": 9
+        }
+      }
+    }
+  },
+  "h5_transfer_rho_vs_temperature": {
+    "nonsmooth_2d_saddle_c0": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_stratum_paired_differences": -0.0028288773450792547,
+        "ci_below_zero": 4,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 5
+      },
+      "recovery_error": {
+        "mean_of_stratum_paired_differences": -0.004674311342619315,
+        "ci_below_zero": 4,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 5
+      },
+      "generalization_gap": {
+        "mean_of_stratum_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      }
+    },
+    "nonsmooth_2d_saddle_c25": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_stratum_paired_differences": -0.0019974845270644055,
+        "ci_below_zero": 2,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 7
+      },
+      "recovery_error": {
+        "mean_of_stratum_paired_differences": -0.0037900407238730485,
+        "ci_below_zero": 4,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 5
+      },
+      "generalization_gap": {
+        "mean_of_stratum_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      }
+    },
+    "robust_phase_retrieval": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_stratum_paired_differences": -0.0005635165073655025,
+        "ci_below_zero": 9,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 0
+      },
+      "recovery_error": {
+        "mean_of_stratum_paired_differences": -0.029208873606152028,
+        "ci_below_zero": 9,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 0
+      },
+      "generalization_gap": {
+        "mean_of_stratum_paired_differences": -9.302829890340701e-07,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      }
+    },
+    "small_relu": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_stratum_paired_differences": 0.0010781842359619946,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      },
+      "recovery_error": {
+        "mean_of_stratum_paired_differences": 0.005396853175192615,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      },
+      "generalization_gap": {
+        "mean_of_stratum_paired_differences": 0.0006653808754149441,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      }
+    },
+    "smooth_2d_saddle": {
+      "strata": 9,
+      "paired_seeds_per_stratum": [
+        6
+      ],
+      "test_loss": {
+        "mean_of_stratum_paired_differences": 2.5463199585285397,
+        "ci_below_zero": 2,
+        "ci_above_zero": 7,
+        "ci_includes_zero": 0
+      },
+      "recovery_error": {
+        "mean_of_stratum_paired_differences": -1.8743705997478115,
+        "ci_below_zero": 7,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 2
+      },
+      "generalization_gap": {
+        "mean_of_stratum_paired_differences": 0.0,
+        "ci_below_zero": 0,
+        "ci_above_zero": 0,
+        "ci_includes_zero": 9
+      }
+    }
+  },
+  "interpretation": "Paired test results are descriptive within benchmark/learning-rate/batch-size strata with six seeds. Intervals are exploratory and not corrected for multiple comparisons. H2-H4 are not evaluated by the primary manifest; it excludes anisotropic and scheduled-noise variants."
+}

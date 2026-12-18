@@ -1,0 +1,3930 @@
+[
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 4,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 4,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 23,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 37,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 8,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "relu_depth",
+        "value": 1,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "noise_scale",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.05,
+        "seed": 53,
+        "method": "SGLD"
+      },
+      {
+        "ablation": "batch_size",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 16,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_hidden_width",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 2,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "relu_depth",
+        "value": 2,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.0,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.02,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.02,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.1,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "noise_scale",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.0,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.0,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.1,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "outlier_fraction",
+        "value": 0.2,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 8,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 8,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 16,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 16,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "robust_phase_retrieval",
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "dimension": 32,
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "phase_retrieval_dimension",
+        "value": 32,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 1,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 1,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 11,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 11,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 11,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 23,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 23,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 23,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 37,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 37,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 37,
+        "method": "SGLD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 53,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "benchmark": "small_relu",
+    "input_dim": 5,
+    "hidden_dim": 8,
+    "hidden_depth": 1,
+    "train_samples": 128,
+    "test_samples": 64,
+    "step_limit": 25,
+    "measurement_iterations": [
+      0,
+      25
+    ],
+    "learning_rate": 0.01,
+    "batch_size": 4,
+    "noise_scale": 0.05,
+    "outlier_fraction": 0.05,
+    "outlier_scale": 0.5,
+    "huber_delta": 0.1,
+    "method": "SGLD",
+    "seed": 53,
+    "heldout_policy": {
+      "calibration": "validation_only",
+      "final_report": "independent_test",
+      "test_reused_for_selection": false
+    },
+    "temperature": 0.001,
+    "ablation_manifest_conditions": [
+      {
+        "ablation": "batch_size",
+        "value": 4,
+        "seed": 53,
+        "method": "SGLD"
+      }
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "series": {
+    "main": {
+      "expected_configurations": 4860,
+      "completed_records": 4860,
+      "unique_expected_hashes": 4860,
+      "unique_observed_hashes": 4860,
+      "manifest_match": true,
+      "termination_reasons": {
+        "step_limit": 4644,
+        "component_budget": 216
+      },
+      "component_cost_totals": {
+        "train": 13458708,
+        "calibration": 0,
+        "diagnostics": 172260,
+        "total": 13630968
+      },
+      "missing_or_incomplete_runs": 0,
+      "validation_errors": {},
+      "git_commits": {
+        "bcf6d816d9169f516d82c45195efac2a93eb6c89": 4860
+      },
+      "source_fingerprints": {
+        "d4c659548c750eef653eaa3a19c25106e816127ca8c588ff54b1f91d375ebff8": 4860
+      },
+      "source_file_manifest_variants": {
+        "2f9d13c6f480a9fa9dd561408718f11cbfa60a76ba1c15e6e28de48ea8f4133a": 4860
+      },
+      "environment_variants": 1,
+      "all_runs_match_frozen_source_manifest": true,
+      "audit_passed": true
+    },
+    "family_specific": {
+      "expected_configurations": 4680,
+      "completed_records": 4680,
+      "unique_expected_hashes": 4680,
+      "unique_observed_hashes": 4680,
+      "manifest_match": true,
+      "termination_reasons": {
+        "step_limit": 4536,
+        "component_budget": 144
+      },
+      "component_cost_totals": {
+        "train": 12164472,
+        "calibration": 0,
+        "diagnostics": 137808,
+        "total": 12302280
+      },
+      "missing_or_incomplete_runs": 0,
+      "validation_errors": {},
+      "git_commits": {
+        "bcf6d816d9169f516d82c45195efac2a93eb6c89": 4680
+      },
+      "source_fingerprints": {
+        "d4c659548c750eef653eaa3a19c25106e816127ca8c588ff54b1f91d375ebff8": 4680
+      },
+      "source_file_manifest_variants": {
+        "2f9d13c6f480a9fa9dd561408718f11cbfa60a76ba1c15e6e28de48ea8f4133a": 4680
+      },
+      "environment_variants": 1,
+      "all_runs_match_frozen_source_manifest": true,
+      "audit_passed": true
+    },
+    "focused": {
+      "expected_configurations": 864,
+      "completed_records": 864,
+      "unique_expected_hashes": 864,
+      "unique_observed_hashes": 864,
+      "manifest_match": true,
+      "termination_reasons": {
+        "step_limit": 864
+      },
+      "component_cost_totals": {
+        "train": 2106000,
+        "calibration": 0,
+        "diagnostics": 506580,
+        "total": 2612580
+      },
+      "missing_or_incomplete_runs": 0,
+      "validation_errors": {},
+      "git_commits": {
+        "bcf6d816d9169f516d82c45195efac2a93eb6c89": 864
+      },
+      "source_fingerprints": {
+        "d4c659548c750eef653eaa3a19c25106e816127ca8c588ff54b1f91d375ebff8": 864
+      },
+      "source_file_manifest_variants": {
+        "2f9d13c6f480a9fa9dd561408718f11cbfa60a76ba1c15e6e28de48ea8f4133a": 864
+      },
+      "environment_variants": 1,
+      "all_runs_match_frozen_source_manifest": true,
+      "audit_passed": true
+    }
+  },
+  "output_equivalence": {
+    "main": {
+      "paired_configurations": 4860,
+      "metric_record_mismatches": 0,
+      "termination_record_mismatches": 0,
+      "missing_original_records": 0,
+      "metrics_examples": []
+    },
+    "family_specific": {
+      "paired_configurations": 4680,
+      "metric_record_mismatches": 0,
+      "termination_record_mismatches": 0,
+      "missing_original_records": 0,
+      "metrics_examples": []
+    },
+    "focused": {
+      "paired_configurations": 864,
+      "metric_record_mismatches": 0,
+      "termination_record_mismatches": 0,
+      "missing_original_records": 0,
+      "metrics_examples": []
+    }
+  },
+  "total_completed_runs": 10404,
+  "all_audits_passed": true,
+  "checkpoint_equivalence": {
+    "main": {
+      "paired_runs": 4860,
+      "checkpoint_files_compared": 28404,
+      "missing_old_runs": 0,
+      "checkpoint_mismatch_runs": 0,
+      "examples": []
+    },
+    "family_specific": {
+      "paired_runs": 4680,
+      "checkpoint_files_compared": 27576,
+      "missing_old_runs": 0,
+      "checkpoint_mismatch_runs": 0,
+      "examples": []
+    },
+    "focused": {
+      "paired_runs": 864,
+      "checkpoint_files_compared": 5184,
+      "missing_old_runs": 0,
+      "checkpoint_mismatch_runs": 0,
+      "examples": []
+    }
+  },
+  "all_outputs_identical_to_existing_runs": true,
+  "checkpoint_files_compared": 61164,
+  "frozen_source_fingerprint": "d4c659548c750eef653eaa3a19c25106e816127ca8c588ff54b1f91d375ebff8"
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.001,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.002912772512224401,
+    "source_validation_loss_ci95": [
+      -0.0032538155653946657,
+      -0.0025717294590541363
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.001,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.0027375519766730454,
+    "source_validation_loss_ci95": [
+      -0.0032473084058559968,
+      -0.002227795547490094
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.01,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.24491080117510708,
+    "source_validation_loss_ci95": [
+      -0.24780562157868066,
+      -0.2420159807715335
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.01,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.24441552968527724,
+    "source_validation_loss_ci95": [
+      -0.24589110661312294,
+      -0.24293995275743155
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.03,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 2.0,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.23598669075213388,
+    "source_validation_loss_ci95": [
+      -0.24304641976619662,
+      -0.22892696173807114
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c0",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.03,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.23659978061365514,
+    "source_validation_loss_ci95": [
+      -0.2451220395046131,
+      -0.22807752172269719
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.001,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 2.0,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.0029196697558505394,
+    "source_validation_loss_ci95": [
+      -0.0031665647614319654,
+      -0.0026727747502691135
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.001,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.0024713421495818105,
+    "source_validation_loss_ci95": [
+      -0.003012482916473673,
+      -0.0019302013826899482
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.01,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 1.0,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.21597186252438502,
+    "source_validation_loss_ci95": [
+      -0.22006836529247573,
+      -0.21187535975629432
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.01,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.2168783759535526,
+    "source_validation_loss_ci95": [
+      -0.22092778866399135,
+      -0.21282896324311387
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.03,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.5,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.20779661545028202,
+    "source_validation_loss_ci95": [
+      -0.218439016424212,
+      -0.19715421447635204
+    ]
+  },
+  {
+    "study": "nonsmooth_2d_saddle_c25",
+    "benchmark": "nonsmooth_active_manifold",
+    "learning_rate": 0.03,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.20399366667693727,
+    "source_validation_loss_ci95": [
+      -0.21486593459494424,
+      -0.1931213987589303
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.001,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.004623445633615979,
+    "source_validation_loss_ci95": [
+      0.0013607843515973956,
+      0.007886106915634562
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.001,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.005151236238366372,
+    "source_validation_loss_ci95": [
+      0.0019034366603462162,
+      0.008399035816386527
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.01,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.0047084467483881716,
+    "source_validation_loss_ci95": [
+      0.001456795406505393,
+      0.00796009809027095
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.01,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.0054724562403063596,
+    "source_validation_loss_ci95": [
+      0.00211194684024005,
+      0.00883296564037267
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.03,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.004794224694081763,
+    "source_validation_loss_ci95": [
+      0.0015515092100024772,
+      0.00803694017816105
+    ]
+  },
+  {
+    "study": "robust_phase_retrieval",
+    "benchmark": "robust_phase_retrieval",
+    "learning_rate": 0.03,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.00568413741700628,
+    "source_validation_loss_ci95": [
+      0.0023334246083157257,
+      0.009034850225696833
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.001,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.13878731607705122,
+    "source_validation_loss_ci95": [
+      0.0626702286783868,
+      0.21490440347571566
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.001,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.13889425976418693,
+    "source_validation_loss_ci95": [
+      0.0623375769483385,
+      0.21545094258003536
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.01,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.13088498763002304,
+    "source_validation_loss_ci95": [
+      0.06480282079955399,
+      0.1969671544604921
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.01,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.01,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.1267930006869058,
+    "source_validation_loss_ci95": [
+      0.04950335263516674,
+      0.20408264873864485
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.03,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.11205421744832333,
+    "source_validation_loss_ci95": [
+      0.06694145576779034,
+      0.15716697912885633
+    ]
+  },
+  {
+    "study": "small_relu",
+    "benchmark": "small_relu",
+    "learning_rate": 0.03,
+    "method": "SGLD",
+    "calibration_batch_size": 4,
+    "applies_to_batch_sizes": [
+      4,
+      8,
+      16
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.10890533116160517,
+    "source_validation_loss_ci95": [
+      0.05408643455452347,
+      0.16372422776868686
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.001,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 2.0,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": 0.0004456798164065277,
+    "source_validation_loss_ci95": [
+      0.0004097356795018988,
+      0.0004816239533111566
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.001,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.01,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.005921169951752891,
+    "source_validation_loss_ci95": [
+      -0.011456239435970728,
+      -0.00038610046753505354
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.01,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 2.0,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -0.4792417823773041,
+    "source_validation_loss_ci95": [
+      -0.9860082752647772,
+      0.027524710510169026
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.01,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.01,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -5.745376876857762,
+    "source_validation_loss_ci95": [
+      -6.248945374619732,
+      -5.241808379095792
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.03,
+    "method": "SGD_RELATIVE_ISOTROPIC",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "relative_intensity",
+    "selected_value": 0.25,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -6.249928630599382,
+    "source_validation_loss_ci95": [
+      -6.249998981882703,
+      -6.2498582793160615
+    ]
+  },
+  {
+    "study": "smooth_2d_saddle",
+    "benchmark": "smooth_quartic_saddle",
+    "learning_rate": 0.03,
+    "method": "SGLD",
+    "calibration_batch_size": 1,
+    "applies_to_batch_sizes": [
+      1,
+      2,
+      4
+    ],
+    "selected_parameter": "temperature",
+    "selected_value": 0.0001,
+    "selection_metric": "mean validation_loss at step_limit",
+    "validation_repeat_count": 6,
+    "source_validation_loss_mean": -6.249868414835942,
+    "source_validation_loss_ci95": [
+      -6.249952703690494,
+      -6.24978412598139
+    ]
+  }
+]

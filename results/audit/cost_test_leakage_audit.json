@@ -1,0 +1,354 @@
+[
+  {
+    "run_dir": "results\\runs\\1750ef38-0fc7-4152-94e0-e22d457cfab9",
+    "experiment_id": "1750ef38-0fc7-4152-94e0-e22d457cfab9",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 53,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\2bbcdacb-3ead-4f11-8ae1-91100fdca912",
+    "experiment_id": "2bbcdacb-3ead-4f11-8ae1-91100fdca912",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 53,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\39616d1d-00bc-4afa-91e2-370f606fb63d",
+    "experiment_id": "39616d1d-00bc-4afa-91e2-370f606fb63d",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 11,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\3b8ac28c-49f3-4819-8603-25bf8eb2e321",
+    "experiment_id": "3b8ac28c-49f3-4819-8603-25bf8eb2e321",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 23,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\56966a2e-c672-4ab4-9eed-098a52340180",
+    "experiment_id": "56966a2e-c672-4ab4-9eed-098a52340180",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 11,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\69a5c021-971b-4782-836c-2aebd1c68175",
+    "experiment_id": "69a5c021-971b-4782-836c-2aebd1c68175",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 37,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\7aee523d-0075-4ab4-8727-65f6be907ebf",
+    "experiment_id": "7aee523d-0075-4ab4-8727-65f6be907ebf",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 53,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\7aef0822-8a92-4e46-8126-7b18af39872b",
+    "experiment_id": "7aef0822-8a92-4e46-8126-7b18af39872b",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 23,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\7d1e9ebb-98ed-4679-8b16-564e88a70a68",
+    "experiment_id": "7d1e9ebb-98ed-4679-8b16-564e88a70a68",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 37,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\8a14af93-be9f-4885-bb32-fa5d62214800",
+    "experiment_id": "8a14af93-be9f-4885-bb32-fa5d62214800",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 23,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\92778f98-35f9-4cdf-ad4e-e9368103b0a1",
+    "experiment_id": "92778f98-35f9-4cdf-ad4e-e9368103b0a1",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 37,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\95293f93-b4e1-4282-86e5-755b93be46a2",
+    "experiment_id": "95293f93-b4e1-4282-86e5-755b93be46a2",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 37,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\c85c6703-8afd-415a-ae33-47ad4303868c",
+    "experiment_id": "c85c6703-8afd-415a-ae33-47ad4303868c",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 11,
+    "test_reused_for_selection": false,
+    "cost_total": 0,
+    "cost_recomputed_total": 0,
+    "cost_consistent": true,
+    "cost_present": false,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "component_cost",
+      "heldout_policy"
+    ],
+    "component_budget": null,
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\d15c9cb6-1c38-4341-bbe5-3ead18b2b91b",
+    "experiment_id": "d15c9cb6-1c38-4341-bbe5-3ead18b2b91b",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 11,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\f1c0e23f-3b32-408d-9564-8a6a612e95dd",
+    "experiment_id": "f1c0e23f-3b32-408d-9564-8a6a612e95dd",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGD",
+    "seed": 53,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  },
+  {
+    "run_dir": "results\\runs\\fbd16e69-e90a-42ac-9311-bc4a956b623c",
+    "experiment_id": "fbd16e69-e90a-42ac-9311-bc4a956b623c",
+    "config_hash": null,
+    "benchmark": "small_relu",
+    "method": "SGLD",
+    "seed": 23,
+    "test_reused_for_selection": false,
+    "cost_total": 3200,
+    "cost_recomputed_total": 3200,
+    "cost_consistent": true,
+    "cost_present": true,
+    "heldout_policy_present": false,
+    "missing_fields": [
+      "heldout_policy"
+    ],
+    "component_budget": {
+      "train": 3200,
+      "calibration": 0,
+      "diagnostics": 0,
+      "total": 3200
+    },
+    "termination_reason": "step_limit"
+  }
+]

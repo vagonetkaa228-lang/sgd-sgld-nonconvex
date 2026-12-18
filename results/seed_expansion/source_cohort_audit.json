@@ -1,0 +1,212 @@
+{
+  "fingerprint_scope": "Each historical fingerprint hashes all src/*.py files, configs/*.yaml files, and results/main_paired_series/main_paired_series.json as one aggregate digest.",
+  "historical_per_file_hashes_recorded": false,
+  "historical_run_cohorts": {
+    "main": [
+      {
+        "source_fingerprint": "1ec8fe62a785679749286f7694bf30a78ecd406d9edca52ff65c5dbfa09fd54d",
+        "run_count": 2430,
+        "seeds": [
+          191,
+          193,
+          197,
+          199,
+          211,
+          223
+        ],
+        "benchmark_counts": {
+          "smooth_quartic_saddle": 486,
+          "robust_phase_retrieval": 486,
+          "nonsmooth_active_manifold": 972,
+          "small_relu": 486
+        },
+        "method_counts": {
+          "SGD_RELATIVE_ISOTROPIC": 1080,
+          "SGD": 270,
+          "FULL_BATCH_TRACE_MATCHED": 270,
+          "SGLD": 810
+        },
+        "trace_matched_isotropic_2d_runs": 0,
+        "config_hash_count": 2430
+      },
+      {
+        "source_fingerprint": "d09fe52a1d1f73bd6b8dc9d93cb4c02ac10aeb58ae5d997f98057348ad74c645",
+        "run_count": 2430,
+        "seeds": [
+          11,
+          23,
+          37,
+          53,
+          71,
+          89
+        ],
+        "benchmark_counts": {
+          "small_relu": 486,
+          "smooth_quartic_saddle": 486,
+          "nonsmooth_active_manifold": 972,
+          "robust_phase_retrieval": 486
+        },
+        "method_counts": {
+          "SGD": 270,
+          "SGLD": 810,
+          "SGD_RELATIVE_ISOTROPIC": 1080,
+          "FULL_BATCH_TRACE_MATCHED": 270
+        },
+        "trace_matched_isotropic_2d_runs": 0,
+        "config_hash_count": 2430
+      }
+    ],
+    "family_specific": [
+      {
+        "source_fingerprint": "1ec8fe62a785679749286f7694bf30a78ecd406d9edca52ff65c5dbfa09fd54d",
+        "run_count": 11,
+        "seeds": [
+          191
+        ],
+        "benchmark_counts": {
+          "smooth_quartic_saddle": 11
+        },
+        "method_counts": {
+          "SGLD_EARLY_SCHEDULE": 3,
+          "SGD_RELATIVE_ISOTROPIC": 4,
+          "SGLD": 3,
+          "SGD": 1
+        },
+        "trace_matched_isotropic_2d_runs": 0,
+        "config_hash_count": 11
+      },
+      {
+        "source_fingerprint": "47fe1df9278ff175c3fca42c6abc822d1d8be7beec558cd0bee1c79336f87777",
+        "run_count": 2340,
+        "seeds": [
+          11,
+          23,
+          37,
+          53,
+          71,
+          89
+        ],
+        "benchmark_counts": {
+          "small_relu": 468,
+          "robust_phase_retrieval": 468,
+          "smooth_quartic_saddle": 468,
+          "nonsmooth_active_manifold": 936
+        },
+        "method_counts": {
+          "SGLD": 540,
+          "SGD_RELATIVE_ISOTROPIC": 720,
+          "FULL_BATCH_TRACE_MATCHED": 180,
+          "SGD_ISOTROPIC_TRACE_MATCHED": 180,
+          "SGLD_EARLY_SCHEDULE": 540,
+          "SGD": 180
+        },
+        "trace_matched_isotropic_2d_runs": 108,
+        "config_hash_count": 2340
+      },
+      {
+        "source_fingerprint": "cf04363e78152f7061619d8571bf43d59456521fc8f09d9a7d0bc666a73c3ab8",
+        "run_count": 2329,
+        "seeds": [
+          191,
+          193,
+          197,
+          199,
+          211,
+          223
+        ],
+        "benchmark_counts": {
+          "robust_phase_retrieval": 468,
+          "small_relu": 468,
+          "nonsmooth_active_manifold": 936,
+          "smooth_quartic_saddle": 457
+        },
+        "method_counts": {
+          "SGD_RELATIVE_ISOTROPIC": 716,
+          "SGLD": 537,
+          "SGLD_EARLY_SCHEDULE": 537,
+          "FULL_BATCH_TRACE_MATCHED": 180,
+          "SGD": 179,
+          "SGD_ISOTROPIC_TRACE_MATCHED": 180
+        },
+        "trace_matched_isotropic_2d_runs": 108,
+        "config_hash_count": 2329
+      }
+    ],
+    "focused": [
+      {
+        "source_fingerprint": "1e43791e160b5f71021e46f66569333343e0e38a4f50e10998e5213c1a189e49",
+        "run_count": 432,
+        "seeds": [
+          157,
+          163,
+          167,
+          173,
+          179,
+          181
+        ],
+        "benchmark_counts": {
+          "small_relu": 168,
+          "smooth_quartic_saddle": 66,
+          "robust_phase_retrieval": 66,
+          "nonsmooth_active_manifold": 132
+        },
+        "method_counts": {
+          "SGD": 60,
+          "SGLD": 120,
+          "ANISOTROPIC_TRACE_MATCHED": 36,
+          "SGD_RELATIVE_ISOTROPIC": 150,
+          "SGD_ISOTROPIC_TRACE_MATCHED": 36,
+          "SGLD_EARLY_SCHEDULE": 30
+        },
+        "trace_matched_isotropic_2d_runs": 0,
+        "config_hash_count": 432
+      },
+      {
+        "source_fingerprint": "82313fc4678310d4dee89c7adcbfc0435fa39830d999fe8cf24dc59a343656b1",
+        "run_count": 432,
+        "seeds": [
+          101,
+          107,
+          113,
+          127,
+          131,
+          149
+        ],
+        "benchmark_counts": {
+          "smooth_quartic_saddle": 66,
+          "robust_phase_retrieval": 66,
+          "nonsmooth_active_manifold": 132,
+          "small_relu": 168
+        },
+        "method_counts": {
+          "SGLD": 120,
+          "SGD_RELATIVE_ISOTROPIC": 150,
+          "SGLD_EARLY_SCHEDULE": 30,
+          "SGD_ISOTROPIC_TRACE_MATCHED": 36,
+          "ANISOTROPIC_TRACE_MATCHED": 36,
+          "SGD": 60
+        },
+        "trace_matched_isotropic_2d_runs": 0,
+        "config_hash_count": 432
+      }
+    ]
+  },
+  "known_scope_review": {
+    "main_grid": "No run uses SGD_ISOTROPIC_TRACE_MATCHED; the later 2D dimension lookup correction does not apply to the main-grid method set.",
+    "family_specific_initial_11": "The 11 runs from the early extension fingerprint use SGD, SGLD, SGLD_EARLY_SCHEDULE, or SGD_RELATIVE_ISOTROPIC only; none invoke the corrected SGD_ISOTROPIC_TRACE_MATCHED branch.",
+    "remaining_uncertainty": "Historical per-file source states cannot be reconstructed, but all 10,404 main, family-specific, and focused configurations were rerun under one file-hashed source tree and their metrics, termination records, and checkpoint arrays match the historical outputs exactly."
+  },
+  "future_provenance_improvement": "The runner now stores SHA-256 for each source/config file alongside the aggregate source_fingerprint in newly created run records.",
+  "audit_passed_for_record_completeness": true,
+  "frozen_rerun_validation": {
+    "completed_configurations": 10404,
+    "frozen_source_fingerprint": "d4c659548c750eef653eaa3a19c25106e816127ca8c588ff54b1f91d375ebff8",
+    "all_runs_share_same_per_file_source_manifest": true,
+    "metric_record_mismatches": 0,
+    "termination_record_mismatches": 0,
+    "checkpoint_files_compared": 61164,
+    "checkpoint_mismatch_runs": 0,
+    "result": "All rerun metrics, termination records, and checkpoint arrays match the pre-existing records exactly."
+  },
+  "scientific_output_equivalence_verified": true
+}

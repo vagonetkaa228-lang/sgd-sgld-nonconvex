@@ -1,0 +1,15 @@
+{
+  "primary_calibration_records": 90,
+  "candidate_groups": 315,
+  "candidate_run_configs_reconstructed": 1890,
+  "candidate_configs_present_in_original_main_manifest": 1890,
+  "candidate_validation_mean_mismatches": 0,
+  "missing_candidate_seed_records": 0,
+  "transfer_selection_records": 30,
+  "transfer_selection_mismatches": 0,
+  "selection_metric": "validation_loss at iteration 500",
+  "test_used_for_selection": false,
+  "additional_calibration_component_evaluations": 0,
+  "accounting_conclusion": "Calibration candidate outcomes are validation metrics emitted by primary main-series runs and are already included in their train component cost; do not add them a second time as separate calibration evaluations.",
+  "audit_passed": true
+}

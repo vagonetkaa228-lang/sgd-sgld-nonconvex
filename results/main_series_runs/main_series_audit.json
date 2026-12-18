@@ -1,0 +1,39 @@
+{
+  "manifest_runs": 2430,
+  "run_config_records": 2430,
+  "unique_config_hashes": 2430,
+  "manifest_config_hashes_match": true,
+  "terminated_runs": 2430,
+  "termination_reasons": {
+    "step_limit": 2322,
+    "component_budget": 108
+  },
+  "method_termination_reasons": {
+    "FULL_BATCH_TRACE_MATCHED|component_budget": 108,
+    "FULL_BATCH_TRACE_MATCHED|step_limit": 162,
+    "SGD|step_limit": 270,
+    "SGD_RELATIVE_ISOTROPIC|step_limit": 1080,
+    "SGLD|step_limit": 810
+  },
+  "total_component_evals": 6815484,
+  "component_cost_arithmetic_errors": 0,
+  "component_budget_violations": 0,
+  "test_selection_policy_violations": 0,
+  "missing_termination_records": 0,
+  "component_budget_last_valid_iteration_errors": 0,
+  "separate_final_grid_planned_runs": 2340,
+  "provenance": {
+    "git_commit": "bcf6d816d9169f516d82c45195efac2a93eb6c89",
+    "git_worktree_dirty": true,
+    "source_fingerprint": "d09fe52a1d1f73bd6b8dc9d93cb4c02ac10aeb58ae5d997f98057348ad74c645",
+    "python_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "matplotlib": "3.8.4",
+      "pytest": "8.2.0",
+      "PyYAML": "6.0.1"
+    }
+  }
+}

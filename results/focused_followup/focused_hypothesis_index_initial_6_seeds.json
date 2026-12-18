@@ -1,0 +1,5906 @@
+[
+  {
+    "config_hash": "db1a2f6a783104a65ff8307f9f3201cfde4f3a416d2e3148906994ea38f1c8a4",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c8f0645e77457166d12486bc1d17c01e8f3a2112bbd0f340538b17d02cf9b784",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "5a158ca5ee76de6d1bad94298f627f2e30266bbe49a97460ffab5ceb5791c7b9",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "dcd1192a87c8fdaf927c5aa2f16a30c0e0062a9bee4b50ecc2b7b77aeb732677",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "512f5b1596d77736191ac331374ce348c5b23ce2a4d8f39a60eb009e0ccc304a",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "e66ec5985447c637cc24dd3fb8573818a6ac29d1058760f8110fe509e85ebb85",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "b24fba9f4fd6dab426e50e469cd1ae87f42f144ce135e2d303feca33791a8c12",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "92b5edb2403980ad33f954ec560c02a8503c94b51a10a13f5d515a952b6cba91",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "4bbbbe15f537027bbc51b18bd54bdeb2bd49018d5a898a558a2c6f9163ee9329",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "30c3e67003af505a9e99919d46a2a5cd7fa8d19a21a65be4ca7b72c1468d5c93",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c6516015b9a5a9c39a2533416343739f03ea1470c18255d5e7d2a846005b31be",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "42701b9cc54261fae81760f991e55676e46ab2063e5ce49668093acb18640980",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "84f44ba5ec26ead9c3eefea5ca929b62d60a3c6c549af64cc54a5d7ab76c08a6",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "9210a2b4518e08e55706e13db3444f334a35a35dc509144475aeb66de56e1c7e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "fd1f3c703d1f33a772ed7163452377b71c716197fba7eca421a9c37611d717e7",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "febb1e1e8819ea1cce7e03ff4a45ee2a469bf11b975748706eabf26ffd110329",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "deb32da74771e250f64e559990edabe4275ce88e4ea9fbff59e3cd9e530d0cc9",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "47fb1c0b6cde8fc63cc28dcbf5cad221a965794f715d2b1b4428330160ce5ac9",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "38cfc0bb84b9681d61d11d6b4b45310fcdd16da7fbe179134190b004eb2df2de",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "d237675ead0a23073da24a5d0bfd1966e25170b93082f043e3583f2940bd6a88",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "71418073a37e725074b21d431c124b85f1d39b8f1c83913dbb2fe5ec95313d78",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "afca9b571808dd41a6bd9de22cdc8163af4fa5994e33d4c3d0988eb39266586b",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "58e3519a56cb922ae89013f58ae38a7663064d238cbd7afe113e5301671da146",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "011d6d5c1a2d940ed41ecab8972f690addb1205044813c40900215c9328ffbf0",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "0bb2427f45a036bb6c55aa04f4db718714b90374bc233b6316d6a4ffaf192df0",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "f26e812eecb3113519c9ff5ad8a7177c8c72da83b8128e9652d7180fd666f869",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "b63eeae632edb1f2ee5dc4052a38138ece84fdbb5eca14e518d0a6c0d4a400e3",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "a9b62357211859762485f5dd3b48c88a6a3f3cc0044630d6f8c12555de8334a7",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "41ffa1a47981217a8eedd7c0686486000cc4be52d68ab47c09abed192026c509",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "c8072ad39d5a48d9e38ce386f5025aeba68387eff4004b1c1a78467e7a97e67c",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "7102b0452ddb79d83792a94b9b9b199315e67d3e0931682f43d7e43b9d0359cb",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c1bb3c80b8fd1fb0de59b036939e1a9c55841b2f90e1a7503ee9d4d0aac805da",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "15c2f46a62a2ddd12c5f2682fcc4c5e467e1694e3f4e9f7bb1b9cf286e2486c9",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "23e82c06b80e080ad2269a20af4f1274bf972d9f9f0ae7f7f553b9220530c3f6",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "eccb8194704cd3822a6394f25842a7a65ef4aa4eb9879a21affdd46c6aa9c8d4",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "7de013234e3959baf0b835bbaf81c6e47d35014ef0ff9dd2885c64b23cf5c90e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 4,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "55506c1e4129a44e0423685ba8b0bbc78cd0f6eb6fa0ca4c652788bcc4ed690a",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "611c7912911862b3f674ec37124f159efbb8d7e49d29e22f283374fe7c93e3e3",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "4c85cae56aa8c1801e4f24c921fa4773dc30b1f3adedd791b55986b41073c086",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "c5a15fe19c9501c7563b6b9403f54ce4ddabe37880c769283c060140a9154a1e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "dbf03869d14db3259e45e1013c1e442f7eee209434be90468a22b7a612dee57a",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "d571355027ad62dcd97fe6c4c6a43931ddf2ba68a8933b068b4bfd73a4bb8f0e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "7224c1f8a7419e64a7340dd63f06a0a36cebb3d36145cafa8cafab825763ecd9",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "8e342bbe9c89d903b8d31cf0d4c5f9fd935225cc15a90e427259895509b0979c",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "a995d9a4e02be9fcc590c3dfc7eb5e99328da90b4e0b7df4c3fa71fbda7f3ef0",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "2c15a7a63ff45354ffe5aa39740982a58a2f39e8271b5ceb388f4e3075cc7980",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "69329ad2e77f8fa51d3e6629cb878371d2e8c751aaf6348a875ca685d92876a3",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "830aacca8d559fb057476ea4b56926e68d35c5d88173c2c597313934e42ba34c",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "43510d22ebd54748d5dc469ea9f7c6a4f6cb4aa4fa4f653f6e709bc71fb15bd8",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "a7eb658eaa4b1fb0ada58fbf507fb21694d5665d1d07fe0664b43d92f058a588",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "c51e148be85fc3bf89ca169246e6e9f84cbae1adc7db20c6798dd706b61a102b",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "bed93a26f5b55a4662130b917d450a405734684ea31f26c2ee2e7715888947df",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD"
+      },
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "f3e31b1fe7f5cdeb45f365eecb22d1ef19425b841790685fbbdd3a3b00fa2dfa",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "5b259ba67e48b25092120cea2a56649a5f4a81aeb1a22961fe819ae067ae0261",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "326d50297b21977842399dbddc4534590082ce0b097ce3dcb3515c03469c3de2",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "0b696b534955745df5e9dd1719b78ca7454e41e7397931262ce0e3a830fefe2d",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "0d350d6eb24b7af4c327ed08530492dfa787f3b9525fc65e4e50d1bce7c3d441",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "ba53a50d083fb525a5438370384f8e587a66f81d29a5612b3a605992e38feecf",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "e4c4cdc76a48c08b707af61889be1be1312959e7a45f4ce308a81f8dfeb471c1",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "26b26a0c3895ec8bc6ef5a396989a836f8f9e5d5a432a1025ddec89e04847617",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "ddd6f1cac2c0b026281f5dc92e872c57450c2d3d9ca7a53a80f5690cb7bea217",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "9377141d70cf60239ee0f05160ba5756aace537f4c7eaba5444cab5158ae4f4f",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "65b3e93335f6dbec7e4fd7ff6adbc77cc35a078fa1e94c39f809bde5dd214c53",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "d081ba257300fb924f87747cc2684ee439c81a48a601b5900f36afbb5fdc560a",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "0419b3fcfaa1f5ddc45f0e8947b507acf2fdf6b24c0a3f2a4bc32fccc1822488",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "4dda860f3beadcf5885f4f7ad34930b52b20b0ace15d8ea9c73cd53ff7a116bd",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "454b6c5306b5500866f48188b362626513d6c0915eaa0c1e0a71ecfdf1f8fbab",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c647289afc56889b5552eb9f31b4b9fe29dc82585658413cb0021f7e4663c24d",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "7bf53705079d5baf47fd660e8c98399119c3186cb24c5ba91a50069baf4e890d",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "a14ed422ea7fa67fac701ce2580271f1499e0e8c5039344d0853227a539db9e7",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "f17342e5575b41f81d4ec431a5304bd22562566af2414aeb77c83594be38a55d",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "1e2cc517df939d817572108ed02a8e0c4d46631e271216c9befca29d160044f5",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 8,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "8046d04ef6b2d0089282ad42ecd19aa69e365bb06d4dbaa359546624a5cbd6e0",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "deade86145cfd454a1d9edcc4302b0b45ef993767d498dfa05b0be52e2f48476",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "59c32309e5b9d5d8578f0439904bcb89f9222356aebc7a89e087d68371066524",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "248c195135e2ff73f2a95545a8bdd97d811c00074b078c7cd3c71b1bf6b02913",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "68645985763cea552f39cc5a726e883edabd9948a421d16c84d17206a248bfa8",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "186d09942ceaa73ce27cc1cc1b073e1fadf27b544be72379c623a70f39c13c49",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "379e33d5bfb80436804b7a67ea4f77e9d955e890736ebf5a93157e0bbfd7bac0",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c5edb4c93b986a8c413b1f25899338c6df413434021e0b221a5fd85f137b1efc",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "729f6aa9f3d29f9a52d56a7784189baac91aaf3ab15e741104e69f9d321f870b",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "1829c5eb8d3386de50c71ee3c8811e967ae04c6f2be179335b111576a5d176c7",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "24cdc510c4995761148256cb70b7c93b68b14cd70a51bdda60da8868f7d71c36",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "c77cd85603799ee4d97e868de4d345755cfb18c2eb1498f1563fa99522b12595",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "b01d714fb7a9d84ab922cd67df6d61944b3c3e084cf83da49e1824364c8f73aa",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "2a5d7d97f8651076c080fff35b3ce4e41e76db0def25c29196b7a7ab22dfff84",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "691a40871d7614ec015087026ebba1ca05262fcfebb23a3ab13967ad24d62459",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "f37720d90a3217ce04cc5a3223cf80edccfe7f15895965f8846ccaecb0ad89d1",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "39789ccdd8b1fb36fe1bceff182440dce31043c4d4804bd7a8a4fca3470f5ddd",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "8d217c34214031250e2457a1441c8bc588b147b0315a2892ab6cdde5ceba69e7",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 4,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "ef4c98d1166f113afdede8f75fb2f9172e90ac22759d99f38941d0b5bf2df90e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "ce3848d910b0483ca35e76f441fca17cae2f6ae70e3b1932cfccb1b89d5eb5d4",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "d543a2105fb980f6a3e17cde0a9540ee0dc71e976107461d319954050c37a9f1",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 101,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "4769c8020630e52326b3779e5f567d5b8afcc76a8705a2708f4162746082a37e",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "ba5122082b3bef26f6b6b5dae5aabcf3990ffb5dc0bedd4062ba5e3013596f54",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "0a9129ebbdbe36c4e11455e1567167f6afc024b02a7f21415f03ab095803b03f",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 107,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "ed5baa48a173219197097cb4407cc0ca330705a3e47b15233ded4e9b61d9efda",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "8bcb3d05f63ddff2ad9938e6a2bfeb0f8aca481c718da2de037e4e057b920943",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "d9586ad3466dcdd84d592d8b8a0d46de539cc43e3b32e296ed6274b874e8f9ec",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 113,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "a48631265272f48aa0df6649370ec435269b3574301dbfcc1c67fc0926e4f18f",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "c4627003c52285708267914e71de64b69a63af149b4f2a18963bea13151071b6",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "efc6e513826be7931fd54d7ea2bc1d408fd0e9df41fbd98fb7302153310f23ea",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 127,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "0e372ad8b0846172dded8049d1430fafcfb5ed5da1c82803b725e717dde255fe",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "e4db7a3eee1825f87d24acc4656d842bc9d478ccebae499496c6296e83a6ee1c",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "bc643740916c29b8008b0068f039c2832aa6b15a643f22353710a4e3280590ee",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 131,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "46c0eae7c55957233e7f5e2e7cba6bd53c8bfafdf1a195ae0ed1ae345db91c85",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD"
+      }
+    ]
+  },
+  {
+    "config_hash": "b93b0bfd01cebfdcc2c26fa7f7c0df0acb305b7e5fd688b4864a2a38f4ee5f66",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "SGD_ISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "6d11e5062a2513fac54eb4292434c93cf7bf2032d04091d5121a3384b2180806",
+    "contexts": [
+      {
+        "hypothesis": "H2_H4",
+        "axis": "relu_hidden_width",
+        "value": 16,
+        "batch_size": 16,
+        "seed": 149,
+        "method": "ANISOTROPIC_TRACE_MATCHED"
+      }
+    ]
+  },
+  {
+    "config_hash": "88aac154fee3bf320b81da63df0044362f5939c56b243baadc294f72077530ee",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "23d92cc7150d9b23b6d078aa08bbb79a3b12c3ff725785bceb2dbff5a33cf257",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "2f8fd85a0a8571518797e05a178a6b4ecedb0b6c57a54b98f2dc551a8b603b92",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "7a2ec402a56e5991f630eea323fc55673142ea66dc58240762a7b566a77b9c1f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "eeb3cf6ff9148505df56e0ce92bb2537648c3e22d3a6c54856edd3da6877504b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "322756ed8761d0b0ae81936ba474420fd3fc74c32823c5b3cbd29a49dc4d838b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "b1cf4f5c0689a72eca5762305b8ea717043a59fc849c7a856a07dd7da7d4c810",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "03fd735c8fbdb9ea99e8719d3026ee58de8b54ce811f51ae6ce4fe9e32ae923f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "f05176cdfba61c7ad0d9fef4f3a5d3f5ba32d40c0b5d9e069a2d3e9043ca60fd",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "1c37906aae7c260aa28028cd76c9f390aab96d416cab2dbd15f6063c0d3612c1",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "df0327a9d728706c913111b6112dfdcac0bd09149b40a6709cd1345b84ce5142",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "c60901dcd8f63a409e05cd52c18ed781b3da1683fec7812e15f4b507f19644f3",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "97dde8c0e174b0f8621d038d7b702631565555840628f33df7af0b2954d12b49",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "3a2d66c05945953b2ce18effbef8c2aa646ff2ff73902ad599ff5857cff349fa",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "0f6c21d609683b12a7f9ffd3cc21f07cb6d02c2bd4632c130816034b42899225",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "7f119d5200537d5aa26a249b37bbbd8b93c68e7fb0e5ba7e605363dab8830216",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "7d3868d37ff37a0e8cb69e9f4d0cccf7396f2daee188252be211551ef85f134f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "8a658d064076b904b9a15b9935a4d1ef68090b5b304280daa8baba424e53802d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "37886f155fab535c4907faefcdcd32c62883a5489073a6018cc8cdc4d64ec38e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "3e4a4e60e681521ec0cecb92f1fddeb465968be2495445886bb135167be385b8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "2b9cdcff3718fc82a8f7a1b3197a03c3a16295146a62a8fc5f3dfc93892b90df",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "82714465a1a7689fd05973efd220bd4e9db84ed14680f589df4c666bfad69f90",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "bead08c07d498ae4b254198ed667ea7c0f954daa9f007e2f9afdd147bd39139f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "a5e15b9db57be7be84ee67e4775d42e41e4da03a10f65df3cfd643ad313d32c6",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "6eb50d34e146fd8117787788ab91ee865dec0baa853320b39afb6409f901f80f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "6a30a44cfb2acac9486d3b4040b6d0ba7628aa7903f09d9a2795539fbcb9bcb8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "50150340ec283a59a4a7d0ecc9a9491cd71d9e1eb9be3bf5cf511a709d375ead",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "cbc0a53225e6a1708d4f7594d4c7c041fbba0fa2fc11ab9bd43e77ff05585696",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "4ef0c574ccf76046ae098dc1476f649b0b9b81949a81a8defe81f721727f2052",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "38a3ce9d6b225785372e7a31a8ff93be8ed5453edc3a23e33493b44c180bd4e7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "4a3835f740c7150b38033cab3de343f96d881500c33418ca42f813e1d8e51653",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "f70643f5c1beeae3ea8c309188c172537492b4dfe057685ee1b21e9ad2451035",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "cd4ee554dee7949c0fb931793647b04f577b754bb5afbde80d7d289969d8fdb7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "5d6a6fe39aed92b436caca8dac22114c4df3e3c907a89a7113e8430edce9c1b1",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "380e4a95f500c83213587ded79c6953f7a8cc568fd86bc0c8ee12c255e1f0f54",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "5921cf822fd491091267f39d0a8e01d912728bd9eb2d624d658dac0e2024cb5c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "e601e3433984d1d15c7ffea8c8a41b636d938dd2eacc627ad98ded20c5c8b1b4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "0ff80828aa140c5fc31bb2a2e9f8c8ed87ac0ba64c814162973caccdee18fb00",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "502391a52ed385250b49dca8f1419e851e5941fc74e3da804246bc00e13cd727",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "fec4fd9c7d1d5ff36cde8d12655da02948e49d74f499b5a9f59af181e8a23653",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "71ab70d8838ec394027a632d68253173619f61433c879069313441ad202a230e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "4b13a77a32849d52f87df6fc811f429b97880eb05f945cf061559abec8a500b6",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "6342182f910be61355e95c99ee1ad5117cd6d20aa43e6fbe9a59f8c62da72b24",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "117c0dfe0deae7551ebd02bade19131c0aa94e42b1e75587f7cd9084d321771b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "3355261b8bb569dac6d9926930bd060280207534ba6eae6273a20f6b860a779d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "a460ca13d3a4a4e13136142343f25b06ff3fc63b92b00f9e31945cf3b16cf33c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "984e7a2eeea6d86a117c2ed8e5bf19a8bceb19417184fed4f62286921d73d0a4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "4a9ffc7f1e284f1dc0c13e1db2da501f568d675054c4bd16718d84a8cd451cbe",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "09802e4695178bd7d904d8c7d00fc5e8f313b4ac0a263f8ce0dc6b5d1136db8d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "c1099f3a310810dd2663392e9233eed9ef90ec2e46a1a1a6d17a749312a59932",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "d5e5d70e8268427f314840917bb3a73030cb43d05ca4ee2efc44dc40f2a0c935",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "c0143bdcf64fb635c178e6346261ee1f5b54921c65b0e3a79cba657c48b55c31",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "fa25fa2c7d10f12a7366d837ee15ea8fc70b18a7d54d9a93052f5e32ea9d3c17",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "388961d3e881037da90884ac2e10ebebf9a3954ad9b7f000e09dc67373be157f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "7579175dc738ec6030e0f8c7fac6cf8e81af2e48ae4c3d60bb39ffec7a4303a9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "d1906c344c938eb8158e080dd4e2347a1913c6b61ef304e85b68642857f904ec",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "0be3f39703f18d9e6941040ff154735bbef355530a3fe1b6ac8ef5a81abee07a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "06981a7af48c32211d0db420102ecc0ba1c662787a33ecb78de40fc719cc5b32",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "cb67570ab896fd247fc4e3d5cb7fed44d6f7beb26af056a5e6a255283179f449",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "709fd31d41ccf03fc7caf9a3c6f4852f6bb84cbb4b1d889fbd887f03761a9119",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "f2127e8e35e5b5b209a629e8122e836cadcc70437d595d7fab9570cc161cd341",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "555ec4a413a155c4c4ec1a53fa31a7c1394c2ed33c76a28e969548a856ee0648",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "963e76663386f745ebd90e40df766e49003fd39aafa3a7500d9671409bef5a51",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "654319608c6f1522c5baf3bc73be61c69f36cfde0f5faed69f7d2409a2947e12",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "35817249adbcbb98fad7b5cdf49f7a5714098f8002dabc8432517be501751334",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "12431ccb9fe2405d7f680d1592225966da4913ea9decd8d94cc706e0d01319cb",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "4b5e0daa5d07d52513ac37a60bf11ce1abe5a690e907c5624255b42244da1986",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "2c620edd2c31cc074ba117d8421c3e05c878f8afb61168e8ca583deef13e37d8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "318fb895da6ba1bbfbc45a2291425bf0fbfd3feb838ded1e8b087f9ed5636a11",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "b34eeb6fe02056b8abcb81c6490a1d041fe0146bab8d57d0d640535fadf5efb2",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "78ce61031fd03a62cb49abf3420730bb0c1cb8415c9b054f0d119f98c5a4bf2b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "1b0e409de0d85b1c4f0389e02694d951713f1970fa291ff911111c4ac1b9fa69",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "e615a1fed3fa9da0f170d00af41c318c3a5b5d4b67ab524dabd216e4f9054280",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "603a60adcc26459c17471fe0b9ac2fe56c3abee52ad1562d748c65ad7d1bc58f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "6f916be03884ebfdb8a2cf84c9a51a9862d35c1f0d6d60b289dc1ad5fd29bbd0",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "7d3657266adb266d0de00267b00db489cc1d78f83bb765e61b0e2d140cf74dec",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "14173ff083c09eeb10f65ca74cc23deef502acaf27a8b5a1d8eb80f858c6c565",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "289ef8c1ac738885f20fec83655b184450bbd3a17e37a1caf89513e12ebcf7c9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "3a42ed673d39d64c96452bc1171e0da869cb1546df22e15829f36c6aea7aec40",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "62b0a3ef48bb5df399b6f67b671e99a142dd667a2b53e4999779c8f302f3e4f7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "d45989e70fa6cff304f223c1a755fa748ce0596be60c7baa855283948d52b0b7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "dc31c8d1318c8dc2e1e44be2cf7772cfa19217c10880d17d34688a75a58666fd",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "21b9d1d17158bc92fa71ff843ae961f63b19e03d6c79263df09b0ecc8cebb505",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "38339586fddfa3d3502a1ca693e620d0358aa612bf9d243d57a43869e627d295",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "7e578f7dabdaefd65e6b95fdeebb35c8b594dc6581625dbbd117e011f305cb89",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "267d117db6a5da3f09b4f8e95bfb463e8d381725135ec828e0f734d461fb545d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "69c9f145a3e9a4373bf63ba0163c12478becd03f1bcabaeb82a368db8dbbd607",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "ad225f06839258342781b2b6c1ee1ad7d5c2de3510cd0b4c627f341cd01a8e4a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "4376ac16ee9a51646c623368e838307c9a20d3d76dbd80336820945a4fcdb6ea",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "2431cebb3c8fd0740bc11e788ae6dc1e1620c1c62f6f0b79fe42a656ad8b8e32",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "5ba581b4ce5b522e33a2f0dc1751d824f4183eb341e211efaa9291740cf8b236",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "998c42b1a4f5a7283126292cdb2d27588532fb8fbaec1d520e5e1cd7ac693ef5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "77d1584134ce0413ced08ccf6a9568956d42d7d0161ab8571f7c537c4712289c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "44af886ad245112d0ec5e27a48eb5d7acb59c9e95ec6f4aaab66bd7330188a83",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "5fd5e1134195d018c213b914ad82013afe1eee7c782c299e6fe5477f59180fc5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "313335a394f32cf8f226d45defc2096171009cb6acbb4a69c086c22828d60944",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "e0d9ef74c2cc78d6b0bd11f4989bd03401ffc3f83892df58891795b597ef4169",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "0f04ae9b7471074e5b32c4e3ceb9fe37d9d53a0fd62c1628a49db70d0e1d7653",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "f78ab25e760779313a5827840482faa26aded5308feb6cea814aa5619b44a7a7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "8c67d49ee911d95128f84f3a094742ba9bcacf4656c5b2d69733cf61db8ddc9e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "6c7a2cc5e5e8042fde29ae71847421d5ded2ff80de9ac8ca7edef1d5c42df5b9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "062e13c8e2a367d6b1e0ffa864e2db806600f44e00920cfa9c4cf43a146672f0",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "cccd030e918c62f972c42fb9a6def4b3447e10c09c3c10f169fe645dcf61d453",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "c42e0bd907d90f7a4cc817b989ec628ee2d4ba71c09ac6300ae03cc9073e6e17",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "cf9c3a87d09755f536b8e73bb805e35acd01e5883ff35cb798ae27da1e2d46a0",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "1839ce3ac2e78cf2e1e3edd6121f4e2dabcba8ecbfe6195950b9a0b8d9ef50b5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "ae5ce4c48f9b750d31ee6771e7cbdcd022cd4db0273ced0ca1b7b4355b9d804a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "fd4f928e5421861083b64a6c7a3d3ee4c0054e2353cebb546c0898bb489f12fb",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "f205b9eec4a72319e2e3c61c85caef5b9a4149439ef862f860f9c41a1ba924f3",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "b9f549117ca6c153414aa516e1e2ef894e227af04544068a28d60691f907c59a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "a305535b2c82ebd457d926bee5423a3a2bcce1dd5f29b69532b33fa61b731543",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "03fc20bd0353e382dec7e12cdb1c39b2bc8a1a604492596c1acdc236e05bac50",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "943cd8b3d140ffd0e48ce795212289f9f03ab5f238b96991a131b82a4017e1d5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "94f942cc579f3571a6e245ada980baeb20ac18aa507259c8c8e5baef7db23a01",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "13dc69f700a5ef3639bfb8a9f93d3ab2e6eeeec2f1bc2310a9c7603a266c36b2",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "183461d1fa5137ab6997f0c1ee4f62e2de496a36bc3e6ad2a48b0ebfcde3eb01",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "6f57cce774c6792ba6beaf2cb1842aef923b2f00cd425b50e8193e47533787c9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "93c5bf750ffafb4920915dabc3563b6886f537d8d85536a2148d9906d9261f33",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "74f4c89b66d0b0557c7abd1edc9318436f9c17f4f14bea526714806f2b502418",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "ebbe550f58db02b734f9a494871666f04e3091ecef290dfca2fe09d073675fa8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "dc95c9d711cf0e1f8690f3e71334a3fd902dd5093558bad32e6071d5bc4be5c4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "d5b4a41399d7fb9c32afea98e5044056ff167a7cbed90e1fa75256b77d08997e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "54b4c727edcd91c51503e464a0576529020ddbcdf1d9842dccdae145184a5f7c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "b2eff188d6c8fa89c3fc28ed799b977b6d096c6c6930a3fbabd252e1c8f67cac",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "2810885a14bc455fce83c6672d517953679e509338a39fb8fe31ee0c86664d7f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "f74fea4eb409fdb2c213c50db4a56307a62e80d6ea61b7a0b3160215a3d7de50",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "7b70b9a65ce6c6fae06648c8800fc0db344fd3676c28f9ad1c6915414e5f308e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "aa8fc757511e10165e21c9c42d76fef244ba8e6f8b6c24e1cb54b44da7e1c981",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "6ecfde229b07cdcb24381329c246be32b689a228a8b33f073b31f3c87a0ad691",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "7493aab2c9380c4ddaf1fe66bb9a7093f922ed045e5165dd5a8d29f03649f6e4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "ee0054552a3deca3f69b94eca87656eccd4514e30cbd046051334b333cfc767d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "60c9054271fcd70b972fd2ef5f9eb274efa37b51f1a225d75fae65d9409f6bf7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "873e5e48f61dc00f4cebfc7260855f64c052d215a1bd36560cfbec7eb99a544c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "d3cd249fcf12aec50219388ba827b1b5ad9188429ab8453af2a49216dee8dab4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "e24ab68f4a55ea3b53413731e348160ce542cf83b5cc27b9a0f50c070d7c49f7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "37d0558fb82623709a95c0b8d382013c08e9747853be20080e8f54d36af0e29c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "45ebb5176864135a367e69f3a77b52425c7d13221cd5c49df8b2c9cb1a22bfb4",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "eafe4c603cb985e42e234c9e24fe788ef71b85b46c3c0e3fea88eba1473d8f7f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "62ee494e9f955b7c1dd455dfd663eb52bb8777ca2c0094436288a25eab0a7857",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "fbb5e29140ebca1f3b98282a9102f5e5a0acb64ed85a8efbac3c648d50d9ad08",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "9c67d566e0218d02229f7d8469d75e2c539cb804bce7669437de4d0ac54f1e80",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "d259521ed0e2dd8f6a7813d44d823a714c3dc8d5bac84b1da2544ee46bba20cf",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "2e7d699139570f48e5fca06b409ba884ab090b458413bee9e2de8c6a93227a1f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "d19b1302cc809df5de7f9ee9865b878644420f9d89a0e8af8e3f62f86673ee0b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "84e0daf7e2599c9dd3afee4d5cdd8f3e29ee1eec85bb6c1e2edfd5792858fe40",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "72c6ec567d02f52c1857830d41efb80c52f4a1f05a1d746627044069cbd37c8c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "d1af09c7bfb8426ff6654a832bf43440d3037ba4afb74f95fed85a73d709c405",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "d16196ddc8f1b3549290de37e4d75ac49ebdd8fa220615c7f0c217c6504195c2",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "d5f6bc8a6fe1fefed665de77b1bc93bbd307e0cb042e79d0ec592d3b8dd6be7a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "3b0d3f2fd87902f330be80b75d03f96b62f551d62afe085c6e80c29997544919",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "a60df1ba207c2c332ce7153eb9a129ba668de49ec33cf6acc846c5f6ea124209",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "d708b5aa1e6be524c227eedd5030c3b7f9983a74c5d479b8d4a59174c38690cd",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "b648fa3f590ce880102322c0706653a10cc7c9677b2eda173eb05a800cbfa92d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "90fa10ac24cd5d9b122d76fae75fb3773413a102b722999f63fdbe1d6ebe8681",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "1520bf393ad5fb6b360226845e6dd1f71cb34ffb37d2815088d0c1d19ce1f6bb",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "940f474a282d61b74715bbc02c22daae386993de295843d56bc74fca63ec057b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "a32a6b97491e0bfa848007180f39d229bf9e643c5defb79a6b0dabcb9dc3a14c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "e835c411fbe7017bee9c49bd0e4fd40cfe9f1ab994f1310d2b4b809c53f9c1de",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "6df5143001ec962b594879476d06165c10c53e47ab15772ccebc911db596a18b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "e631818f0b9d12a8ef1b04f7385136025c3ff58aa9a2f7b17ba3dac2fb6765b7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "48a411744e5314f178b03672bfcb90b26b76f328c84b17eb9fd1ae0baa995896",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "383ef8581c86afceb0d2c4b4fb504ee88287c540dcef5649e48e8cbd983a7a32",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "acb74fbe9694fe91bdb1c14d20ded74304644c7c245a59d10798fee42a948a70",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "07c2de9abbe32f502661e40db9b27d7890420ee205c3b0b35819ce81bf9dab44",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "ea8fdf3b84b38b51e6b4223cb84ba47442e34283f2a626f449f3e90b2eb2b0d6",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "302dff7d3453008b872d23156fb3c89810d5a1620b7e3acc782b26262221151f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "7b6899c337404efa4d9226d1f097313cba6414b013565475b822ba7986afb5b9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "d70b28ce7fbe2261ebf102bf52269f8faabea366f05cbf242019faf8ddd995f9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "749ba01236beafc786c9c1dc0e70f6693a582725ad22d187b11cacb12fb26bfd",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "1ddf5b220aa449a7695eecf523143295c9adeb8c34a3d434466e1580a929fd00",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "e472e7a7f0cf8f2bd1ad58fd77b516d9c39cfd9e8d7ae3e99eeb0e72750f56ff",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "dfccd713eaf4c839c663c226e4c25930654bc0a32903bf665ab749e84e20a86f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "2f59dd0becbecb3fc60e12ac11a9cc539ae9ee68326c6e074dd886f2e12ecf59",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "772a474dd9ffbff51f223d4b863b474ba77bc08cf83500019d1258f2a0974805",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "dae47e0ca491c038ec121ecf19bed54d3eb18a415682046ff479dccb5e18c201",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "cbdb114debab2a73ed565d5231ab3090c6c5d88c969c0cd94ea7332adf870e3c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "a27f28ea524c43c5eacb9f52ad95bf8829e9f9a8233b14b5b983cf054997edd6",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "2616bba7f8c62f5b03390456f6860cd29b27c84094304613e9523549c99a5a4f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "a4dede2c3ed6a6c53befa201be1b4055faedfacd60af6ff30ffd0e96d4054dd6",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "4bdeae5751b3e3ee75815797680d9e187ceb48fe1895be71eafb77bcea1d1d00",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "493fe60c2a17ebbe95438a44beb2f1fda26aa23804899055f11094878a960d0e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "d06b2884f30c3ee17050c5f6251b192560954b51b43376bfe1e5bfc51d44a357",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "d0a239adbf188f606e9a140745d12fecc74e5c40f181dd0ac423039d5abdc86a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "e494ac2f310d63b0155b53469297cd505f436d3b01da4e03c5797a7db68405ec",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "f49401ce4bd6dac1c201e038a62c962f5ca6859695ac3f3acf3e9c91b6501520",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "sgd_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "5792f7617d1bff614fde678c16ffe4f8113c936beb2ebc82f5e67af125c2bf63",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "88d9ea73ec40c0a008845b38247da78a884f7383afe13ce200de4406e8b661e5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "7589cdd6757c08a8e50b47e5d72ed1d0f95c5bdc5d36ffd909a0fa54df880215",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "15907c378fb6d8d3eaa91aa28e9f46a7ec274ee80c34f07e7db7e6482a21c428",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "82d3354b53ac38ea9746a45287413a779cfb5fbc6f9d8e58d9308912ae8241a3",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.0001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "1d5b9e30fd5e16169a0e90d2e4fcd3b882ee33fcb40b3b8d845c2b15ac7bf82f",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "1badb909fd2419593e6bc60b46232ed24a2b46cdb94cee9ae852dddb73855390",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "8917c8a48265ab8664aaadbde64d7cd53d65c8d021d8087e17027a44d3026a92",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "3df113dded8ee98dd6d863fabf825a8f014f239a50fb0046092a5c347f6162df",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "1eee7ec125b00483ab30093d28000ac4d32172ed8f8a4d77a1d67552ced068f8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "3cee960dc52e062b5d76b5f161592351fa46376a5069d89a3d713ddeff1b3324",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "88e125c7a0bb14c7377d27664e9289796740442d703733fd0b7a8ca666c6962d",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "381b8fd091d5e2210905899668620e61cfce8fbeb7378b0684ed08213b530d92",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101
+      }
+    ]
+  },
+  {
+    "config_hash": "6c2044118f258380dc6149a8fa619992723e646cd1a5a703d499493b8b7a055a",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "1b2d0c5b462762fbd3c30073010bd2c0b715e1bdc37fe565f3e80deac4b87105",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "275fbc6ba096c6087b5659167b03c062955d6bf6242fd619cd8c3284123e963c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "5eb8f7274c27d283b58059c9185c1a0629f9b723abbed47704a930ae2defd62e",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "7e8b9e108603f29ff49a67e33fd1cb3edb99c6c137e178795b752ee6ddc44685",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "bada8600abe387930b968dcd9a69016a60d64eca100c9676ca6bc9014197a0f1",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "2c312d15a5eb5cffea9177375cd7305cf36434fc94a3d93a862818ee9e60eea2",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107
+      }
+    ]
+  },
+  {
+    "config_hash": "5df680e7c8522d949578d4f1194efb3601a39e195ae07aa24169eb41e3ee92de",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "b3962c98c6cad723f406ea7c7d4d9ec69139778052da1baccd4d3e43b5824af8",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "d5d57b9f3047aaf3b6b0c6f72e8f690a1213175851a1f289a6865bc882fa93a5",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "c82656d2a3f5e4ff06ec986642a62a8cba5d4e1b8d89ec5c45f467b1c158fb2c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "0dba8fecc96a9f98f09c8e508a15f4c7a0a0c7ef4dd980427f6fb62749a7bb2b",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "e473ac8534b74a7aa462892d9e2bfa990d50db4d5de57c9ef47426bed4e0d098",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "9fb5c8d26710853838ce47b55d09f6b06b07a509cbc949359388a8d85b60c3dc",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113
+      }
+    ]
+  },
+  {
+    "config_hash": "5f83447e14f3a8979869da63877159cc9791385aa12aacca441071c70a52c014",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "49b273d387614d0ce147bb28072df3c355c530dd0f77c91d00253bca4f8cc954",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "4e229f35990662c374f98bcb7975b52f4e6011ddafad8cf79b9c675fabb8ba57",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "102e0be62d75087b80bc9222423cff6445d0d8e9bcc494aff2f59ebe43b15fe2",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "4dd607a8e06581fabbf00b86e481b984ad7476d2ddf44c17b6889da13fef9f77",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "68153a5339224e948bff7d4329af21a85285762f8bf97f44159d543298a99249",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "7b770e819521e4cfcb4ac039faa9a6b1a88700b54bd11701b1dcc4cadaf500a7",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127
+      }
+    ]
+  },
+  {
+    "config_hash": "e05e34e07e1ab4d3892fd3becc98ae2c088428ff72ee01a1d10270c680251dfa",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "c6a21a688c964c719b36eb6186d447ec2eff0fbc3dc5b80e19a51fbff38512c3",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "3d2ccb5e82fb98243df5cf8eeb611f4a074380a43a6d9ed836fc3a6a81dc6dab",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "62434d00a6760c7e42f6b8141ffb8241162d534b146122a704b7e7fd9a86dc98",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "b9c3d0357056b1c7698bc82ebdda187b5ad25495bf1903fc9ca7bfc78505e78c",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "6fbf670914dd23a420b5c7ddda03dd63999950bf7b7efea4135df33665ca0bf1",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "f130510cce2d06077952a386e0a37bae04c1340a2d433916a97497b9de33b8a1",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131
+      }
+    ]
+  },
+  {
+    "config_hash": "57ac37637ed7898af2bb05e45775961782f892a567893ba4b17a18bd6fa351dc",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "b19a7646b9af368fe1c3dfa733d10c384cafd1946d36002376289b9a55202aaf",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "a9626711f3efb01e081f4b4a24d0f561291a0cd8fca5aae11f53ec48c0062dcf",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 0.5
+      }
+    ]
+  },
+  {
+    "config_hash": "ee3cd2d1e9b1f1ad3eafa9769c0f1ff764a5ad91b00dbb0723ddb599478159ec",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "6886248d400f82fc201a60f774c8936f002b0275efebaeae1ecc7bd45d0285ad",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "relative_noise",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "rho": 2.0
+      }
+    ]
+  },
+  {
+    "config_hash": "4c20f2a6a712cc7e2fcb21a33dfde8250ace663896f9dd11d9c91fac95f1dede",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "ac5a24db0a3c31785a79b32110162aefd4f71c831ca0b414b06a325a9604bdd9",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.001
+      },
+      {
+        "hypothesis": "H3",
+        "role": "fixed_schedule_baseline",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149
+      }
+    ]
+  },
+  {
+    "config_hash": "bbad1e45603525ef161148fdcca8c918490269fed0ca873aa6586c2a745148de",
+    "contexts": [
+      {
+        "hypothesis": "H1",
+        "role": "fixed_temperature",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.01
+      }
+    ]
+  },
+  {
+    "config_hash": "6769842a88987356b1d569e2c3c6656483bf873da6c6ddd073afbec8bbcb9161",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "748ad4f95979d0a2ad1fb54985fa6185466828299bdba5a0ad84d21738d7fc02",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "7c90b65b797092f1db6991bb875446d8d00a7fa1a02a1273577e8f4c26aa6480",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "11b4ba0c01a7eb6fc1377d3d1fde1f969ee4b3becf3eea5f0b2ca179177dc5aa",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "fe3fec99b537bbb2c4ae4f6a3aced2df4c87d0997717413d40db2958e1f23922",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "eb34b48e25fa8c79323c033b6bc1631027e73d4f32dc71fb8f8331b8db5c2a61",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "smooth_2d_saddle",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "cf1d9035bbc7651177848fc4f9ca53aed50a8e103638f75749bf1a89eca84bdb",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "843fdc50f3e43934c144e9808ef24c3f5831e073f805c13a7141b56f3716205e",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "9318606895efc007f276ff8c17e06587a7b5eb21c4f991a964ccb98b486bfcd7",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "ecb7616fe28f42fac580eb892b65c1d35980b2c976d916d8a1d0c8575486a3a7",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "063f8cbe196cb35747433ff7d78d652a5fa7a826d008043506ff7e5521e804ce",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "6cfc30f4da8c363f3b4826736866abd1c033e9716b25aa6045e6e20d317ae6c5",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c0",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "9f5b2a2490224115a89551bc65e63b4edcce928e408f69d5e1be74fe6bf3ef57",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "506ce3591d77d33115b039ffc9b24f8fc2f3973f961f38e45b5734110181006b",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "f3f7d69e00d8670ca43730eb9141caddaf91970ad93c5046a11a7b056af07721",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "6831897a9e24c5dc73e61b9a75982dfeaf6dbef664150152eb2d36162b6846d2",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "4d5cb81eddfc214eec5d5503fda03af0913e51eba91401e1f9daf85bc1eff3e8",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "8890702e061a66807318982e21a46084f2b4114297304727f5a7d5756d96caca",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "nonsmooth_2d_saddle_c25",
+        "batch_size": 1,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "847975aacfdc40985dda0e3af6fca5660dbe8fe1f10eae14d0784d06b0102cd1",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "cfe6d69c4bd1b44f64a0dde032ae13f692b67ea130793b30b1a109109bd926e4",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "5dd520c2804106eeb072dc174b3e0c66aff611628aaee7b9e4e00386f3738cf9",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "d659be95c67e135f59a9214ccd70128218bbf6854dd7600466dbddccbbdb3902",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "762cecbd41ecbf8b7b12ad86762be6ff852c080015f0b1d970c04bac815af9fe",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "98f8d0eb24ba1a37fa5c8fcc53802be2509e316b0e456cef1534f42896c8e943",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "robust_phase_retrieval",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "dcc66da029d0c870646933ef42dee71b90fe647c578132673cec991cd6f4992e",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "e8c7516ddd840e7f58739a8a2c86d989f27b1ba86991fd71d963620c47f55b0e",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "3d17fa800b7970c5de91f0002c59d216343df60131f1db47c2bae38a870d2ea9",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "234d273fe7b7abba5441a3a5aba595a7da22bee83eb7cb0ed4e5f48f59ce7b66",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "a4aae77e1a306fdec71b954388bc5824e96b8024a9eab5e7ecb4d0d46e8976dd",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "79fcb37f731d49d5adcbd489ecd679736e54b54a6ca664d5fde4d736e06cab20",
+    "contexts": [
+      {
+        "hypothesis": "H3",
+        "role": "early_schedule",
+        "study": "small_relu",
+        "batch_size": 4,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "c22a6a2c356e81133ee9e1daaa2f8985504b412a78b2907227e6ab0b48758a2b",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "0056930320113c80ec33a29e28793ea92f22068fc3471dd9b102cd5157784de0",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "3f04c2089294ff07035129b99ec130421e99cd1ded886cd51718e62d8c194672",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "a008c7c238e2884e814b9d8cbb64589f6042dbd9bfb9d2706e030d25b47a9cd4",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "caf8c70e067598d522b7a66ab5d9a16a9b5bcc56a8fedf90cd30f5a11c402d97",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "c1250607b2d4084b01aaf669f55503c0899bb756c005b0942a6ce7ba93323516",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "88e372af268f0220a7dcf0fe6acb1e5e69c5094a07e155cbb3428bf353b0f4dd",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "a5fe778e674a11d30063e9bc8c6d3c32f1cf14aa1ea37fbd89addffe88eef82c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "1322fa452c05f44ed13eb316f6bdc4f4cf7f628878dfda9466209280e6ff4ef3",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "5bf636efba277513e858001eb5460cdc3d1759aa85ba6d9a5e259b67613681c1",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "5207e5341b132671a64a802ee606c4850e98ca4930ddcad2bfdc86817395932a",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "c8106cf7b50f4041c53bc8ee762b9750733b5495359049fbd5197d7ec5303c09",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "smooth_2d_saddle",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "fb612e65fb58671166ee839915357f4e18fb30448b04bf5118e895fe3e12bd61",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "65ef212196dcf3f7116f0216308398a90daed137f765e28bb6ac2f15214bbde4",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "35356e67206d3eb056e95ff6800400314cbf44650cb41cc0460ff64713682970",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "0c7e8602a9750d9738c1973d4e2fc84027b5cbce169bf0629b539a6e888c18ba",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "165de5ecd777e67db2626fb1b0ed5269f36d48629472cfb4f5a028780c5495c4",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "7401089b27322277d38999db27f92623dd4bd3e37999259c43e7462c9ca0702c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "143664abfaac7ee11d8340d739576427924c7354577684b1bf341cec6392e8a0",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "13e8a45d263c4549703903bb44f45bbf3a9b8f45537c6c35f697fca2db27892a",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "ee33589d7149112a46984ee2c5a952f02834dec9861f089284ca4295078da82b",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "9549975e1bea995d7fc70460bde118762d3bd07a2a75ae40256c9fc319ee0b7c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "27d7ca9785652924f11f6783d25a5e84848bd7b2a3ab4ff24cd5b9d3d68e35b9",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "43cb8fc92d152d225436dd064fefc23a0b1603c5d57f0ff137b96de83270ff5c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c0",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "c0d977f447eea5f7e01d30ab39a006713350fcc8e5403e8472b76ca43301257c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "ba916bed7b1f5e74f3961289ebc7697fe4edbe806159cc4d3b805fbd88776581",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "627b9f24ca771be9188f75e7e5fefc7b73262ebf8e5e1c2b1a9ccfa12dcc7365",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "fbe8ad9d75a4a06f2c887ccf6b5251dc02c11a7d8a7ba07c9f0a0d005e3452c8",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "9c4b8bc2c0f2ec581f7f36d48e954bf2ffbda55b96260af7c4558853fcb00d34",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "6351ca4ef7d174ca625648ca466ea76cdec143afd88f4882bc4a6f3d692f1315",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "b9f99de31ac91c2ab65636f381f993f7edb1b9d6b4a630097e7c0a1910bef299",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "491b425fcaeaba6fab6f6be1d2c9075af61855c63f8c2583260bc950b2dc989f",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "e8e0c7862f18f9f79c20456280ecc775051c5941455d7649e538228ae4228977",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "948f259bab4cfb88681e4b8d5ddbac728ea41a71eb1a8b054db29fe9a5a39de7",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "3a4d19bd1578ee8723374f96a742c5357456a0784f3a680ef9180afed8135457",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "rho": 1.0
+      }
+    ]
+  },
+  {
+    "config_hash": "8687ef43725aeb0f915bea1a37c02fb3c4f517a15c574e419839b7611f115c17",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "nonsmooth_2d_saddle_c25",
+        "source_batch_size": 1,
+        "target_batch_size": 2,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "e115bead7e4cfebaffd73fac2b432267cd8ee8a66dbd8297420dbac04896752c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "cebd96935805f8abbc2e835370956fe60eb2748e6c0fb75fd219b6fc42e0a410",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 101,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "9383bdbe5ed4731e7cb895f2d247cf98161e947642b4dc26a570d109dd90b6a5",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "849cfc5518616a93724ba325549b54b0950547e992306aacc670ee3ae922030c",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 107,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "b5ba7fb4c5da464c39e3bcd023090afb8e5c74dd0a54fba7a1dfd0a37b852326",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "106c29b6ee485273765ed7b5f83e8dfce1ffe2dbc6d224acbfa8922b39f49e7f",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 113,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "7d777d13da224e8f0b4428f487ad918779e5d417ed2189b57aa86fcf8627d4e4",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "7eaf5e7e4d17708d32783c24774ad9c8f23db42d66803de9e139043fd79734b7",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 127,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "bd73b8d8883830979baf5ae940365ddd602625da5c72f9972b9018d646eb86d3",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "5bd0cf03dd497d40283d57ef5b95b05f9b7756b93e9c30783726ed374c9e369a",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 131,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "232da75d228d2455cb29b7f19ff9a512e3c6390daf541a0d75989cc24cd709c9",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "ee3b454d56ceeb74d2f76ce399a1e5065ed1f563ec5c7e34b5d7b96abdbe79ae",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "robust_phase_retrieval",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 149,
+        "temperature": 0.0001
+      }
+    ]
+  },
+  {
+    "config_hash": "2398723e5d7af0eb3a6d237652933729c32efe8de025cb251bfc5c26d9f7f394",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 101,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "d35b97498cc01bf694bb267a24dc1e41fcd49e54a4900ebdb7edcec471000772",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 101,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "6fabea32103184fcf7f965fca2601f845c89ecc763adf09430c81788572138be",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 107,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "1ff20281cf603ce123c04521b038bea3feaadf8845f72a1356ecefdf99c20f4f",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 107,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "a6a8f61ee34fdaed008c5bab9f61001f8260bf7cfb6badca53fab983cd4ff0b7",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 113,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "c8de4603a721ce1203beb929f1bb5938e4e4c949f07ea994a8f1937d57e0a692",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 113,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "5bdc407861dffef726b68cb4ee9981917cb3c3121faf5a2e6e5277e97cca0f72",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 127,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "33509496ced7b4fe1954d84a72b6287cc07289a38cfef36f4a8f5f9abf38a381",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 127,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "0b75f1687dcd9e94d7d13b3d37948673cd44a820186666027cf9d36c43efe1f1",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 131,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "30712987dc06b5848f3bd03ad141f3037949adfbe2362a24a5de42ee744420b9",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 131,
+        "temperature": 0.001
+      }
+    ]
+  },
+  {
+    "config_hash": "7e9ac9b1a1a4d9084b783ab17f75b52992b05b5a5572e1da20af895170dad320",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "transferred_rho",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 149,
+        "rho": 0.25
+      }
+    ]
+  },
+  {
+    "config_hash": "c3e786df5b386a708f997c6eaa20c0f5f275217a439430e0c1199a96a0bc7211",
+    "contexts": [
+      {
+        "hypothesis": "H5",
+        "role": "fixed_temperature_transfer_comparator",
+        "study": "small_relu",
+        "source_batch_size": 4,
+        "target_batch_size": 16,
+        "seed": 149,
+        "temperature": 0.001
+      }
+    ]
+  }
+]
